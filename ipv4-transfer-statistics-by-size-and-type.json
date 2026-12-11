@@ -1,0 +1,1050 @@
+{
+  "schemaVersion": 1,
+  "dataset": "IPv4 transfers from the five Regional Internet Registries, split by block size and transfer type",
+  "updatedAt": "2026-12-02T03:00:03Z",
+  "latestMonth": "2026-12",
+  "firstMonth": "2009-10",
+  "transferCount": 100259,
+  "addressCount": 1508460384,
+  "sizeBands": [
+    {
+      "id": "24",
+      "label": "/24 and smaller"
+    },
+    {
+      "id": "23-22",
+      "label": "/23–/22"
+    },
+    {
+      "id": "21-20",
+      "label": "/21–/20"
+    },
+    {
+      "id": "19-17",
+      "label": "/19–/17"
+    },
+    {
+      "id": "16up",
+      "label": "/16 and larger"
+    }
+  ],
+  "transferTypes": [
+    {
+      "id": "RESOURCE_TRANSFER",
+      "label": "Market transfer"
+    },
+    {
+      "id": "MERGER_ACQUISITION",
+      "label": "Merger or acquisition"
+    },
+    {
+      "id": "NOT_DISTINGUISHED",
+      "label": "Not distinguished by the registry"
+    }
+  ],
+  "latestTwelveMonths": {
+    "months": 12,
+    "from": "2025-12",
+    "to": "2026-11",
+    "sizes": {
+      "24": {
+        "transfers": 3222,
+        "addresses": 824704
+      },
+      "23-22": {
+        "transfers": 3529,
+        "addresses": 2936192
+      },
+      "21-20": {
+        "transfers": 1562,
+        "addresses": 4637440
+      },
+      "19-17": {
+        "transfers": 1021,
+        "addresses": 14194944
+      },
+      "16up": {
+        "transfers": 502,
+        "addresses": 75404288
+      }
+    },
+    "types": {
+      "RESOURCE_TRANSFER": {
+        "transfers": 6040,
+        "addresses": 45558400
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2947,
+        "addresses": 44865920
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 849,
+        "addresses": 7573248
+      }
+    }
+  },
+  "yearlySizes": [
+    {
+      "24": {
+        "transfers": 8,
+        "addresses": 2048
+      },
+      "year": 2009,
+      "23-22": {
+        "transfers": 8,
+        "addresses": 5120
+      },
+      "21-20": {
+        "transfers": 4,
+        "addresses": 10240
+      },
+      "19-17": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "16up": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "24": {
+        "transfers": 1,
+        "addresses": 256
+      },
+      "year": 2010,
+      "23-22": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "21-20": {
+        "transfers": 3,
+        "addresses": 10240
+      },
+      "19-17": {
+        "transfers": 1,
+        "addresses": 32768
+      },
+      "16up": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "24": {
+        "transfers": 29,
+        "addresses": 7424
+      },
+      "year": 2011,
+      "23-22": {
+        "transfers": 13,
+        "addresses": 9984
+      },
+      "21-20": {
+        "transfers": 17,
+        "addresses": 52736
+      },
+      "19-17": {
+        "transfers": 14,
+        "addresses": 197120
+      },
+      "16up": {
+        "transfers": 21,
+        "addresses": 3471360
+      }
+    },
+    {
+      "24": {
+        "transfers": 18,
+        "addresses": 4608
+      },
+      "year": 2012,
+      "23-22": {
+        "transfers": 23,
+        "addresses": 19968
+      },
+      "21-20": {
+        "transfers": 19,
+        "addresses": 55808
+      },
+      "19-17": {
+        "transfers": 29,
+        "addresses": 391168
+      },
+      "16up": {
+        "transfers": 33,
+        "addresses": 6212352
+      }
+    },
+    {
+      "24": {
+        "transfers": 9,
+        "addresses": 2304
+      },
+      "year": 2013,
+      "23-22": {
+        "transfers": 63,
+        "addresses": 60928
+      },
+      "21-20": {
+        "transfers": 96,
+        "addresses": 312832
+      },
+      "19-17": {
+        "transfers": 80,
+        "addresses": 1277952
+      },
+      "16up": {
+        "transfers": 38,
+        "addresses": 7814400
+      }
+    },
+    {
+      "24": {
+        "transfers": 64,
+        "addresses": 16384
+      },
+      "year": 2014,
+      "23-22": {
+        "transfers": 333,
+        "addresses": 318720
+      },
+      "21-20": {
+        "transfers": 424,
+        "addresses": 1242880
+      },
+      "19-17": {
+        "transfers": 234,
+        "addresses": 3315712
+      },
+      "16up": {
+        "transfers": 102,
+        "addresses": 13854976
+      }
+    },
+    {
+      "24": {
+        "transfers": 906,
+        "addresses": 231936
+      },
+      "year": 2015,
+      "23-22": {
+        "transfers": 1393,
+        "addresses": 1142016
+      },
+      "21-20": {
+        "transfers": 714,
+        "addresses": 1960448
+      },
+      "19-17": {
+        "transfers": 321,
+        "addresses": 4374784
+      },
+      "16up": {
+        "transfers": 194,
+        "addresses": 54232320
+      }
+    },
+    {
+      "24": {
+        "transfers": 1117,
+        "addresses": 285952
+      },
+      "year": 2016,
+      "23-22": {
+        "transfers": 1584,
+        "addresses": 1383168
+      },
+      "21-20": {
+        "transfers": 1001,
+        "addresses": 2908416
+      },
+      "19-17": {
+        "transfers": 642,
+        "addresses": 8976640
+      },
+      "16up": {
+        "transfers": 378,
+        "addresses": 121224704
+      }
+    },
+    {
+      "24": {
+        "transfers": 1530,
+        "addresses": 390784
+      },
+      "year": 2017,
+      "23-22": {
+        "transfers": 2279,
+        "addresses": 2003456
+      },
+      "21-20": {
+        "transfers": 1193,
+        "addresses": 3483136
+      },
+      "19-17": {
+        "transfers": 778,
+        "addresses": 11579392
+      },
+      "16up": {
+        "transfers": 515,
+        "addresses": 108654592
+      }
+    },
+    {
+      "24": {
+        "transfers": 1794,
+        "addresses": 459008
+      },
+      "year": 2018,
+      "23-22": {
+        "transfers": 2678,
+        "addresses": 2356224
+      },
+      "21-20": {
+        "transfers": 1731,
+        "addresses": 5396736
+      },
+      "19-17": {
+        "transfers": 1614,
+        "addresses": 24698624
+      },
+      "16up": {
+        "transfers": 986,
+        "addresses": 257496832
+      }
+    },
+    {
+      "24": {
+        "transfers": 1538,
+        "addresses": 393534
+      },
+      "year": 2019,
+      "23-22": {
+        "transfers": 3171,
+        "addresses": 2820608
+      },
+      "21-20": {
+        "transfers": 1393,
+        "addresses": 4094466
+      },
+      "19-17": {
+        "transfers": 957,
+        "addresses": 13329152
+      },
+      "16up": {
+        "transfers": 500,
+        "addresses": 62887936
+      }
+    },
+    {
+      "24": {
+        "transfers": 1856,
+        "addresses": 475008
+      },
+      "year": 2020,
+      "23-22": {
+        "transfers": 3655,
+        "addresses": 3299584
+      },
+      "21-20": {
+        "transfers": 1449,
+        "addresses": 4088576
+      },
+      "19-17": {
+        "transfers": 786,
+        "addresses": 11018240
+      },
+      "16up": {
+        "transfers": 413,
+        "addresses": 70584320
+      }
+    },
+    {
+      "24": {
+        "transfers": 3343,
+        "addresses": 854688
+      },
+      "year": 2021,
+      "23-22": {
+        "transfers": 4634,
+        "addresses": 4132992
+      },
+      "21-20": {
+        "transfers": 1632,
+        "addresses": 4768000
+      },
+      "19-17": {
+        "transfers": 933,
+        "addresses": 12763904
+      },
+      "16up": {
+        "transfers": 453,
+        "addresses": 77046272
+      }
+    },
+    {
+      "24": {
+        "transfers": 2401,
+        "addresses": 614132
+      },
+      "year": 2022,
+      "23-22": {
+        "transfers": 3628,
+        "addresses": 3172608
+      },
+      "21-20": {
+        "transfers": 1440,
+        "addresses": 4065536
+      },
+      "19-17": {
+        "transfers": 834,
+        "addresses": 12382464
+      },
+      "16up": {
+        "transfers": 653,
+        "addresses": 96138752
+      }
+    },
+    {
+      "24": {
+        "transfers": 3222,
+        "addresses": 824224
+      },
+      "year": 2023,
+      "23-22": {
+        "transfers": 4222,
+        "addresses": 3616768
+      },
+      "21-20": {
+        "transfers": 1254,
+        "addresses": 3592448
+      },
+      "19-17": {
+        "transfers": 833,
+        "addresses": 12432896
+      },
+      "16up": {
+        "transfers": 573,
+        "addresses": 48264704
+      }
+    },
+    {
+      "24": {
+        "transfers": 3567,
+        "addresses": 912716
+      },
+      "year": 2024,
+      "23-22": {
+        "transfers": 4083,
+        "addresses": 3535872
+      },
+      "21-20": {
+        "transfers": 1577,
+        "addresses": 4755456
+      },
+      "19-17": {
+        "transfers": 1000,
+        "addresses": 15032320
+      },
+      "16up": {
+        "transfers": 816,
+        "addresses": 142609408
+      }
+    },
+    {
+      "24": {
+        "transfers": 2905,
+        "addresses": 742944
+      },
+      "year": 2025,
+      "23-22": {
+        "transfers": 3614,
+        "addresses": 3031552
+      },
+      "21-20": {
+        "transfers": 1573,
+        "addresses": 4789760
+      },
+      "19-17": {
+        "transfers": 1010,
+        "addresses": 14499328
+      },
+      "16up": {
+        "transfers": 758,
+        "addresses": 129346816
+      }
+    },
+    {
+      "24": {
+        "transfers": 2804,
+        "addresses": 717696
+      },
+      "year": 2026,
+      "23-22": {
+        "transfers": 3026,
+        "addresses": 2496640
+      },
+      "21-20": {
+        "transfers": 1385,
+        "addresses": 4129792
+      },
+      "19-17": {
+        "transfers": 938,
+        "addresses": 13043968
+      },
+      "16up": {
+        "transfers": 398,
+        "addresses": 59214848
+      }
+    }
+  ],
+  "registrySizes": [
+    {
+      "24": {
+        "transfers": 10,
+        "addresses": 2560
+      },
+      "registry": "AFRINIC",
+      "23-22": {
+        "transfers": 26,
+        "addresses": 24064
+      },
+      "21-20": {
+        "transfers": 32,
+        "addresses": 99328
+      },
+      "19-17": {
+        "transfers": 37,
+        "addresses": 537344
+      },
+      "16up": {
+        "transfers": 19,
+        "addresses": 5839104
+      }
+    },
+    {
+      "24": {
+        "transfers": 516,
+        "addresses": 132096
+      },
+      "registry": "APNIC",
+      "23-22": {
+        "transfers": 3070,
+        "addresses": 2810368
+      },
+      "21-20": {
+        "transfers": 1436,
+        "addresses": 3582208
+      },
+      "19-17": {
+        "transfers": 680,
+        "addresses": 10357504
+      },
+      "16up": {
+        "transfers": 395,
+        "addresses": 72091648
+      }
+    },
+    {
+      "24": {
+        "transfers": 10973,
+        "addresses": 2809088
+      },
+      "registry": "ARIN",
+      "23-22": {
+        "transfers": 8345,
+        "addresses": 6638848
+      },
+      "21-20": {
+        "transfers": 6277,
+        "addresses": 19971072
+      },
+      "19-17": {
+        "transfers": 5261,
+        "addresses": 79910656
+      },
+      "16up": {
+        "transfers": 5141,
+        "addresses": 1012587264
+      }
+    },
+    {
+      "24": {
+        "transfers": 419,
+        "addresses": 107264
+      },
+      "registry": "LACNIC",
+      "23-22": {
+        "transfers": 713,
+        "addresses": 622592
+      },
+      "21-20": {
+        "transfers": 200,
+        "addresses": 636928
+      },
+      "19-17": {
+        "transfers": 62,
+        "addresses": 720896
+      },
+      "16up": {
+        "transfers": 4,
+        "addresses": 262144
+      }
+    },
+    {
+      "24": {
+        "transfers": 15194,
+        "addresses": 3884638
+      },
+      "registry": "RIPE NCC",
+      "23-22": {
+        "transfers": 26253,
+        "addresses": 23310336
+      },
+      "21-20": {
+        "transfers": 8960,
+        "addresses": 25427970
+      },
+      "19-17": {
+        "transfers": 4964,
+        "addresses": 67820032
+      },
+      "16up": {
+        "transfers": 1272,
+        "addresses": 168274432
+      }
+    }
+  ],
+  "yearlyTypes": [
+    {
+      "year": 2009,
+      "RESOURCE_TRANSFER": {
+        "transfers": 20,
+        "addresses": 17408
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "year": 2010,
+      "RESOURCE_TRANSFER": {
+        "transfers": 2,
+        "addresses": 8192
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 3,
+        "addresses": 35072
+      }
+    },
+    {
+      "year": 2011,
+      "RESOURCE_TRANSFER": {
+        "transfers": 53,
+        "addresses": 1931776
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 41,
+        "addresses": 1806848
+      }
+    },
+    {
+      "year": 2012,
+      "RESOURCE_TRANSFER": {
+        "transfers": 36,
+        "addresses": 4927744
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 86,
+        "addresses": 1756160
+      }
+    },
+    {
+      "year": 2013,
+      "RESOURCE_TRANSFER": {
+        "transfers": 184,
+        "addresses": 7105792
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 102,
+        "addresses": 2362624
+      }
+    },
+    {
+      "year": 2014,
+      "RESOURCE_TRANSFER": {
+        "transfers": 977,
+        "addresses": 14389504
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 180,
+        "addresses": 4359168
+      }
+    },
+    {
+      "year": 2015,
+      "RESOURCE_TRANSFER": {
+        "transfers": 2998,
+        "addresses": 49452800
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 322,
+        "addresses": 5909248
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 208,
+        "addresses": 6579456
+      }
+    },
+    {
+      "year": 2016,
+      "RESOURCE_TRANSFER": {
+        "transfers": 3150,
+        "addresses": 26671616
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 1031,
+        "addresses": 99750400
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 541,
+        "addresses": 8356864
+      }
+    },
+    {
+      "year": 2017,
+      "RESOURCE_TRANSFER": {
+        "transfers": 3536,
+        "addresses": 60896768
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2056,
+        "addresses": 59994496
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 703,
+        "addresses": 5220096
+      }
+    },
+    {
+      "year": 2018,
+      "RESOURCE_TRANSFER": {
+        "transfers": 4211,
+        "addresses": 51658880
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 4244,
+        "addresses": 228492928
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 348,
+        "addresses": 10255616
+      }
+    },
+    {
+      "year": 2019,
+      "RESOURCE_TRANSFER": {
+        "transfers": 4390,
+        "addresses": 38342272
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2739,
+        "addresses": 40527552
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 430,
+        "addresses": 4655872
+      }
+    },
+    {
+      "year": 2020,
+      "RESOURCE_TRANSFER": {
+        "transfers": 5267,
+        "addresses": 28336256
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2374,
+        "addresses": 44154880
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 518,
+        "addresses": 16974592
+      }
+    },
+    {
+      "year": 2021,
+      "RESOURCE_TRANSFER": {
+        "transfers": 6793,
+        "addresses": 31768256
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3548,
+        "addresses": 60282720
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 654,
+        "addresses": 7514880
+      }
+    },
+    {
+      "year": 2022,
+      "RESOURCE_TRANSFER": {
+        "transfers": 4764,
+        "addresses": 47712308
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3561,
+        "addresses": 64713152
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 631,
+        "addresses": 3948032
+      }
+    },
+    {
+      "year": 2023,
+      "RESOURCE_TRANSFER": {
+        "transfers": 6138,
+        "addresses": 41612800
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3249,
+        "addresses": 23787168
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 717,
+        "addresses": 3331072
+      }
+    },
+    {
+      "year": 2024,
+      "RESOURCE_TRANSFER": {
+        "transfers": 7078,
+        "addresses": 43636684
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3220,
+        "addresses": 119536768
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 745,
+        "addresses": 3672320
+      }
+    },
+    {
+      "year": 2025,
+      "RESOURCE_TRANSFER": {
+        "transfers": 6741,
+        "addresses": 55374880
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2296,
+        "addresses": 93649920
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 823,
+        "addresses": 3385600
+      }
+    },
+    {
+      "year": 2026,
+      "RESOURCE_TRANSFER": {
+        "transfers": 5146,
+        "addresses": 40974464
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2640,
+        "addresses": 31519104
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 765,
+        "addresses": 7109376
+      }
+    }
+  ],
+  "registryTypes": [
+    {
+      "registry": "AFRINIC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 27,
+        "addresses": 214528
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 97,
+        "addresses": 6287872
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "registry": "APNIC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 6097,
+        "addresses": 88973824
+      }
+    },
+    {
+      "registry": "ARIN",
+      "RESOURCE_TRANSFER": {
+        "transfers": 15164,
+        "addresses": 351573504
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 20833,
+        "addresses": 770343424
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "registry": "LACNIC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 1398,
+        "addresses": 2349824
+      }
+    },
+    {
+      "registry": "RIPE NCC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 46293,
+        "addresses": 193030368
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 10350,
+        "addresses": 95687040
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    }
+  ],
+  "registryTypeCoverage": [
+    {
+      "registry": "ARIN",
+      "types": [
+        "MERGER_ACQUISITION",
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": "2015-05-11T15:43:42Z"
+    },
+    {
+      "registry": "RIPE NCC",
+      "types": [
+        "MERGER_ACQUISITION",
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": "2017-06-21T19:00:00Z"
+    },
+    {
+      "registry": "APNIC",
+      "types": [
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": null
+    },
+    {
+      "registry": "LACNIC",
+      "types": [
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": null
+    },
+    {
+      "registry": "AFRINIC",
+      "types": [
+        "MERGER_ACQUISITION",
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": "2018-02-12T00:00:00Z"
+    }
+  ],
+  "sources": [
+    {
+      "registry": "ARIN",
+      "url": "https://ftp.arin.net/pub/stats/arin/transfers/transfers_latest.json",
+      "producer": "ARIN",
+      "recordsFrom": "2009-10-12T18:09:00Z",
+      "recordsTo": "2026-11-30T20:37:02Z",
+      "publishedAt": "2026-12-01T04:59:14Z"
+    },
+    {
+      "registry": "RIPE NCC",
+      "url": "https://ftp.ripe.net/pub/stats/ripencc/transfers/transfers_latest.json",
+      "producer": "RIPE NCC",
+      "recordsFrom": "2012-10-17T19:00:00Z",
+      "recordsTo": "2026-12-01T19:00:00Z",
+      "publishedAt": "2026-12-02T03:00:03Z"
+    },
+    {
+      "registry": "APNIC",
+      "url": "https://ftp.apnic.net/stats/apnic/transfers/transfers_latest.json",
+      "producer": "APNIC",
+      "recordsFrom": "2010-04-07T00:29:32Z",
+      "recordsTo": "2026-12-01T18:00:03Z",
+      "publishedAt": "2026-12-01T18:00:03Z"
+    },
+    {
+      "registry": "LACNIC",
+      "url": "https://ftp.lacnic.net/pub/stats/lacnic/transfers/transfers_latest.json",
+      "producer": "LACNIC",
+      "recordsFrom": "2016-09-14T07:00:00Z",
+      "recordsTo": "2026-12-01T13:00:00Z",
+      "publishedAt": "2026-12-01T13:00:00Z"
+    },
+    {
+      "registry": "AFRINIC",
+      "url": "https://ftp.afrinic.net/pub/stats/afrinic/transfers/transfers_latest.json",
+      "producer": "AFRINIC",
+      "recordsFrom": "2018-01-01T00:00:00Z",
+      "recordsTo": "2026-12-02T02:00:01Z",
+      "publishedAt": "2026-12-02T02:00:01Z"
+    }
+  ]
+}

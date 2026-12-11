@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "IPv4 transfer statistics"
+type: dataset
+authors:
+  - name: "LARUS Limited"
+    website: "https://larus.net/"
+url: "https://larus.net/ipv4-transfer-statistics/"
+repository-code: "https://github.com/LARUS-Limited/ipv4-transfer-statistics"
+abstract: "Every IPv4 transfer the five Regional Internet Registries publish, counted once and aggregated by month since October 2009: volume, addresses moved, per-registry totals, cross-region flows, block sizes and transfer types. CSV and JSON, refreshed every month."
+keywords:
+  - IPv4
+  - IPv4 transfers
+  - IP addresses
+  - Regional Internet Registry
+  - dataset
+license: CC-BY-4.0
+date-released: "2026-12-11"

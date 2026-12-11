@@ -1,0 +1,73 @@
+window,registry,transfer_type,transfers,ipv4_addresses
+2009,all,Market transfer,20,17408
+2009,all,Merger or acquisition,,
+2009,all,Not distinguished by the registry,0,0
+2010,all,Market transfer,2,8192
+2010,all,Merger or acquisition,,
+2010,all,Not distinguished by the registry,3,35072
+2011,all,Market transfer,53,1931776
+2011,all,Merger or acquisition,,
+2011,all,Not distinguished by the registry,41,1806848
+2012,all,Market transfer,36,4927744
+2012,all,Merger or acquisition,,
+2012,all,Not distinguished by the registry,86,1756160
+2013,all,Market transfer,184,7105792
+2013,all,Merger or acquisition,,
+2013,all,Not distinguished by the registry,102,2362624
+2014,all,Market transfer,977,14389504
+2014,all,Merger or acquisition,,
+2014,all,Not distinguished by the registry,180,4359168
+2015,all,Market transfer,2998,49452800
+2015,all,Merger or acquisition,322,5909248
+2015,all,Not distinguished by the registry,208,6579456
+2016,all,Market transfer,3150,26671616
+2016,all,Merger or acquisition,1031,99750400
+2016,all,Not distinguished by the registry,541,8356864
+2017,all,Market transfer,3536,60896768
+2017,all,Merger or acquisition,2056,59994496
+2017,all,Not distinguished by the registry,703,5220096
+2018,all,Market transfer,4211,51658880
+2018,all,Merger or acquisition,4244,228492928
+2018,all,Not distinguished by the registry,348,10255616
+2019,all,Market transfer,4390,38342272
+2019,all,Merger or acquisition,2739,40527552
+2019,all,Not distinguished by the registry,430,4655872
+2020,all,Market transfer,5267,28336256
+2020,all,Merger or acquisition,2374,44154880
+2020,all,Not distinguished by the registry,518,16974592
+2021,all,Market transfer,6793,31768256
+2021,all,Merger or acquisition,3548,60282720
+2021,all,Not distinguished by the registry,654,7514880
+2022,all,Market transfer,4764,47712308
+2022,all,Merger or acquisition,3561,64713152
+2022,all,Not distinguished by the registry,631,3948032
+2023,all,Market transfer,6138,41612800
+2023,all,Merger or acquisition,3249,23787168
+2023,all,Not distinguished by the registry,717,3331072
+2024,all,Market transfer,7078,43636684
+2024,all,Merger or acquisition,3220,119536768
+2024,all,Not distinguished by the registry,745,3672320
+2025,all,Market transfer,6741,55374880
+2025,all,Merger or acquisition,2296,93649920
+2025,all,Not distinguished by the registry,823,3385600
+2026,all,Market transfer,5146,40974464
+2026,all,Merger or acquisition,2640,31519104
+2026,all,Not distinguished by the registry,765,7109376
+all-time,AFRINIC,Market transfer,27,214528
+all-time,AFRINIC,Merger or acquisition,97,6287872
+all-time,AFRINIC,Not distinguished by the registry,0,0
+all-time,APNIC,Market transfer,0,0
+all-time,APNIC,Merger or acquisition,0,0
+all-time,APNIC,Not distinguished by the registry,6097,88973824
+all-time,ARIN,Market transfer,15164,351573504
+all-time,ARIN,Merger or acquisition,20833,770343424
+all-time,ARIN,Not distinguished by the registry,0,0
+all-time,LACNIC,Market transfer,0,0
+all-time,LACNIC,Merger or acquisition,0,0
+all-time,LACNIC,Not distinguished by the registry,1398,2349824
+all-time,RIPE NCC,Market transfer,46293,193030368
+all-time,RIPE NCC,Merger or acquisition,10350,95687040
+all-time,RIPE NCC,Not distinguished by the registry,0,0
+latest-12-months,all,Market transfer,6040,45558400
+latest-12-months,all,Merger or acquisition,2947,44865920
+latest-12-months,all,Not distinguished by the registry,849,7573248

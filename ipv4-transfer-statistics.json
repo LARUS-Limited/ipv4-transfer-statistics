@@ -1,0 +1,7198 @@
+{
+  "schemaVersion": 1,
+  "dataset": "IPv4 transfers published by the five Regional Internet Registries, aggregated by month",
+  "updatedAt": "2026-12-02T03:00:03Z",
+  "latestMonth": "2026-12",
+  "firstMonth": "2009-10",
+  "transferCount": 100259,
+  "addressCount": 1508460384,
+  "coverage": [
+    {
+      "registry": "ARIN",
+      "firstDate": "2009-10-12T18:09:00Z",
+      "lastDate": "2026-11-30T20:37:02Z",
+      "transfers": 35997,
+      "addresses": 1121916928
+    },
+    {
+      "registry": "RIPE NCC",
+      "firstDate": "2012-10-17T19:00:00Z",
+      "lastDate": "2026-12-01T19:00:00Z",
+      "transfers": 56643,
+      "addresses": 288717408
+    },
+    {
+      "registry": "APNIC",
+      "firstDate": "2010-11-19T09:18:22Z",
+      "lastDate": "2026-12-01T06:29:21Z",
+      "transfers": 6097,
+      "addresses": 88973824
+    },
+    {
+      "registry": "LACNIC",
+      "firstDate": "2016-09-14T11:00:00Z",
+      "lastDate": "2026-11-27T13:00:00Z",
+      "transfers": 1398,
+      "addresses": 2349824
+    },
+    {
+      "registry": "AFRINIC",
+      "firstDate": "2018-02-12T00:00:00Z",
+      "lastDate": "2026-11-16T17:44:08Z",
+      "transfers": 124,
+      "addresses": 6502400
+    }
+  ],
+  "sources": [
+    {
+      "registry": "ARIN",
+      "url": "https://ftp.arin.net/pub/stats/arin/transfers/transfers_latest.json",
+      "producer": "ARIN",
+      "recordsFrom": "2009-10-12T18:09:00Z",
+      "recordsTo": "2026-11-30T20:37:02Z",
+      "publishedAt": "2026-12-01T04:59:14Z"
+    },
+    {
+      "registry": "RIPE NCC",
+      "url": "https://ftp.ripe.net/pub/stats/ripencc/transfers/transfers_latest.json",
+      "producer": "RIPE NCC",
+      "recordsFrom": "2012-10-17T19:00:00Z",
+      "recordsTo": "2026-12-01T19:00:00Z",
+      "publishedAt": "2026-12-02T03:00:03Z"
+    },
+    {
+      "registry": "APNIC",
+      "url": "https://ftp.apnic.net/stats/apnic/transfers/transfers_latest.json",
+      "producer": "APNIC",
+      "recordsFrom": "2010-04-07T00:29:32Z",
+      "recordsTo": "2026-12-01T18:00:03Z",
+      "publishedAt": "2026-12-01T18:00:03Z"
+    },
+    {
+      "registry": "LACNIC",
+      "url": "https://ftp.lacnic.net/pub/stats/lacnic/transfers/transfers_latest.json",
+      "producer": "LACNIC",
+      "recordsFrom": "2016-09-14T07:00:00Z",
+      "recordsTo": "2026-12-01T13:00:00Z",
+      "publishedAt": "2026-12-01T13:00:00Z"
+    },
+    {
+      "registry": "AFRINIC",
+      "url": "https://ftp.afrinic.net/pub/stats/afrinic/transfers/transfers_latest.json",
+      "producer": "AFRINIC",
+      "recordsFrom": "2018-01-01T00:00:00Z",
+      "recordsTo": "2026-12-02T02:00:01Z",
+      "publishedAt": "2026-12-02T02:00:01Z"
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2009-10",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2009-11",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2009-12",
+      "transfers": 18,
+      "addresses": 11264
+    },
+    {
+      "month": "2010-06",
+      "transfers": 2,
+      "addresses": 8192
+    },
+    {
+      "month": "2010-11",
+      "transfers": 3,
+      "addresses": 35072
+    },
+    {
+      "month": "2011-01",
+      "transfers": 3,
+      "addresses": 6656
+    },
+    {
+      "month": "2011-02",
+      "transfers": 3,
+      "addresses": 66048
+    },
+    {
+      "month": "2011-03",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "month": "2011-04",
+      "transfers": 4,
+      "addresses": 199168
+    },
+    {
+      "month": "2011-05",
+      "transfers": 5,
+      "addresses": 17920
+    },
+    {
+      "month": "2011-06",
+      "transfers": 34,
+      "addresses": 436480
+    },
+    {
+      "month": "2011-07",
+      "transfers": 2,
+      "addresses": 1280
+    },
+    {
+      "month": "2011-08",
+      "transfers": 18,
+      "addresses": 406528
+    },
+    {
+      "month": "2011-09",
+      "transfers": 8,
+      "addresses": 192512
+    },
+    {
+      "month": "2011-10",
+      "transfers": 5,
+      "addresses": 1265664
+    },
+    {
+      "month": "2011-11",
+      "transfers": 4,
+      "addresses": 6912
+    },
+    {
+      "month": "2011-12",
+      "transfers": 7,
+      "addresses": 1139200
+    },
+    {
+      "month": "2012-01",
+      "transfers": 12,
+      "addresses": 385536
+    },
+    {
+      "month": "2012-02",
+      "transfers": 14,
+      "addresses": 946688
+    },
+    {
+      "month": "2012-03",
+      "transfers": 13,
+      "addresses": 1174784
+    },
+    {
+      "month": "2012-04",
+      "transfers": 7,
+      "addresses": 204800
+    },
+    {
+      "month": "2012-05",
+      "transfers": 13,
+      "addresses": 1124352
+    },
+    {
+      "month": "2012-06",
+      "transfers": 3,
+      "addresses": 81920
+    },
+    {
+      "month": "2012-07",
+      "transfers": 10,
+      "addresses": 75520
+    },
+    {
+      "month": "2012-08",
+      "transfers": 9,
+      "addresses": 691200
+    },
+    {
+      "month": "2012-09",
+      "transfers": 5,
+      "addresses": 213760
+    },
+    {
+      "month": "2012-10",
+      "transfers": 11,
+      "addresses": 397824
+    },
+    {
+      "month": "2012-11",
+      "transfers": 13,
+      "addresses": 1162496
+    },
+    {
+      "month": "2012-12",
+      "transfers": 12,
+      "addresses": 225024
+    },
+    {
+      "month": "2013-01",
+      "transfers": 14,
+      "addresses": 750592
+    },
+    {
+      "month": "2013-02",
+      "transfers": 18,
+      "addresses": 1030400
+    },
+    {
+      "month": "2013-03",
+      "transfers": 12,
+      "addresses": 179712
+    },
+    {
+      "month": "2013-04",
+      "transfers": 15,
+      "addresses": 352256
+    },
+    {
+      "month": "2013-05",
+      "transfers": 34,
+      "addresses": 805376
+    },
+    {
+      "month": "2013-06",
+      "transfers": 21,
+      "addresses": 1389312
+    },
+    {
+      "month": "2013-07",
+      "transfers": 16,
+      "addresses": 513024
+    },
+    {
+      "month": "2013-08",
+      "transfers": 22,
+      "addresses": 312832
+    },
+    {
+      "month": "2013-09",
+      "transfers": 22,
+      "addresses": 153344
+    },
+    {
+      "month": "2013-10",
+      "transfers": 37,
+      "addresses": 548864
+    },
+    {
+      "month": "2013-11",
+      "transfers": 39,
+      "addresses": 3096832
+    },
+    {
+      "month": "2013-12",
+      "transfers": 36,
+      "addresses": 335872
+    },
+    {
+      "month": "2014-01",
+      "transfers": 39,
+      "addresses": 441856
+    },
+    {
+      "month": "2014-02",
+      "transfers": 71,
+      "addresses": 1439488
+    },
+    {
+      "month": "2014-03",
+      "transfers": 59,
+      "addresses": 561920
+    },
+    {
+      "month": "2014-04",
+      "transfers": 72,
+      "addresses": 894720
+    },
+    {
+      "month": "2014-05",
+      "transfers": 60,
+      "addresses": 1638656
+    },
+    {
+      "month": "2014-06",
+      "transfers": 73,
+      "addresses": 2299648
+    },
+    {
+      "month": "2014-07",
+      "transfers": 76,
+      "addresses": 1135104
+    },
+    {
+      "month": "2014-08",
+      "transfers": 111,
+      "addresses": 1549312
+    },
+    {
+      "month": "2014-09",
+      "transfers": 63,
+      "addresses": 1239296
+    },
+    {
+      "month": "2014-10",
+      "transfers": 117,
+      "addresses": 2329600
+    },
+    {
+      "month": "2014-11",
+      "transfers": 153,
+      "addresses": 2470144
+    },
+    {
+      "month": "2014-12",
+      "transfers": 263,
+      "addresses": 2748928
+    },
+    {
+      "month": "2015-01",
+      "transfers": 182,
+      "addresses": 8986112
+    },
+    {
+      "month": "2015-02",
+      "transfers": 350,
+      "addresses": 6830336
+    },
+    {
+      "month": "2015-03",
+      "transfers": 334,
+      "addresses": 3973888
+    },
+    {
+      "month": "2015-04",
+      "transfers": 274,
+      "addresses": 2388480
+    },
+    {
+      "month": "2015-05",
+      "transfers": 222,
+      "addresses": 3584512
+    },
+    {
+      "month": "2015-06",
+      "transfers": 432,
+      "addresses": 1366016
+    },
+    {
+      "month": "2015-07",
+      "transfers": 315,
+      "addresses": 1946880
+    },
+    {
+      "month": "2015-08",
+      "transfers": 301,
+      "addresses": 7812864
+    },
+    {
+      "month": "2015-09",
+      "transfers": 268,
+      "addresses": 8235520
+    },
+    {
+      "month": "2015-10",
+      "transfers": 257,
+      "addresses": 3156736
+    },
+    {
+      "month": "2015-11",
+      "transfers": 266,
+      "addresses": 9269248
+    },
+    {
+      "month": "2015-12",
+      "transfers": 327,
+      "addresses": 4390912
+    },
+    {
+      "month": "2016-01",
+      "transfers": 213,
+      "addresses": 1074688
+    },
+    {
+      "month": "2016-02",
+      "transfers": 280,
+      "addresses": 2310656
+    },
+    {
+      "month": "2016-03",
+      "transfers": 336,
+      "addresses": 4436480
+    },
+    {
+      "month": "2016-04",
+      "transfers": 287,
+      "addresses": 3497472
+    },
+    {
+      "month": "2016-05",
+      "transfers": 420,
+      "addresses": 31302144
+    },
+    {
+      "month": "2016-06",
+      "transfers": 469,
+      "addresses": 5163520
+    },
+    {
+      "month": "2016-07",
+      "transfers": 429,
+      "addresses": 3002368
+    },
+    {
+      "month": "2016-08",
+      "transfers": 479,
+      "addresses": 66258176
+    },
+    {
+      "month": "2016-09",
+      "transfers": 412,
+      "addresses": 7345408
+    },
+    {
+      "month": "2016-10",
+      "transfers": 446,
+      "addresses": 5010688
+    },
+    {
+      "month": "2016-11",
+      "transfers": 374,
+      "addresses": 2686720
+    },
+    {
+      "month": "2016-12",
+      "transfers": 577,
+      "addresses": 2690560
+    },
+    {
+      "month": "2017-01",
+      "transfers": 285,
+      "addresses": 6854912
+    },
+    {
+      "month": "2017-02",
+      "transfers": 266,
+      "addresses": 3114240
+    },
+    {
+      "month": "2017-03",
+      "transfers": 630,
+      "addresses": 3684352
+    },
+    {
+      "month": "2017-04",
+      "transfers": 438,
+      "addresses": 8284032
+    },
+    {
+      "month": "2017-05",
+      "transfers": 401,
+      "addresses": 2146816
+    },
+    {
+      "month": "2017-06",
+      "transfers": 1005,
+      "addresses": 35788800
+    },
+    {
+      "month": "2017-07",
+      "transfers": 597,
+      "addresses": 6113536
+    },
+    {
+      "month": "2017-08",
+      "transfers": 444,
+      "addresses": 9239168
+    },
+    {
+      "month": "2017-09",
+      "transfers": 444,
+      "addresses": 4805888
+    },
+    {
+      "month": "2017-10",
+      "transfers": 473,
+      "addresses": 20102912
+    },
+    {
+      "month": "2017-11",
+      "transfers": 633,
+      "addresses": 17093632
+    },
+    {
+      "month": "2017-12",
+      "transfers": 679,
+      "addresses": 8883072
+    },
+    {
+      "month": "2018-01",
+      "transfers": 428,
+      "addresses": 4179968
+    },
+    {
+      "month": "2018-02",
+      "transfers": 744,
+      "addresses": 48451840
+    },
+    {
+      "month": "2018-03",
+      "transfers": 541,
+      "addresses": 6725632
+    },
+    {
+      "month": "2018-04",
+      "transfers": 634,
+      "addresses": 10935168
+    },
+    {
+      "month": "2018-05",
+      "transfers": 503,
+      "addresses": 5606912
+    },
+    {
+      "month": "2018-06",
+      "transfers": 533,
+      "addresses": 12138752
+    },
+    {
+      "month": "2018-07",
+      "transfers": 724,
+      "addresses": 62991744
+    },
+    {
+      "month": "2018-08",
+      "transfers": 594,
+      "addresses": 8948480
+    },
+    {
+      "month": "2018-09",
+      "transfers": 1054,
+      "addresses": 46959616
+    },
+    {
+      "month": "2018-10",
+      "transfers": 857,
+      "addresses": 19852800
+    },
+    {
+      "month": "2018-11",
+      "transfers": 1372,
+      "addresses": 55089664
+    },
+    {
+      "month": "2018-12",
+      "transfers": 819,
+      "addresses": 8526848
+    },
+    {
+      "month": "2019-01",
+      "transfers": 408,
+      "addresses": 2913792
+    },
+    {
+      "month": "2019-02",
+      "transfers": 511,
+      "addresses": 2664448
+    },
+    {
+      "month": "2019-03",
+      "transfers": 668,
+      "addresses": 12371456
+    },
+    {
+      "month": "2019-04",
+      "transfers": 739,
+      "addresses": 10757888
+    },
+    {
+      "month": "2019-05",
+      "transfers": 846,
+      "addresses": 10067968
+    },
+    {
+      "month": "2019-06",
+      "transfers": 603,
+      "addresses": 5035520
+    },
+    {
+      "month": "2019-07",
+      "transfers": 388,
+      "addresses": 7234304
+    },
+    {
+      "month": "2019-08",
+      "transfers": 675,
+      "addresses": 4088768
+    },
+    {
+      "month": "2019-09",
+      "transfers": 483,
+      "addresses": 2092800
+    },
+    {
+      "month": "2019-10",
+      "transfers": 648,
+      "addresses": 7449472
+    },
+    {
+      "month": "2019-11",
+      "transfers": 576,
+      "addresses": 2769408
+    },
+    {
+      "month": "2019-12",
+      "transfers": 1014,
+      "addresses": 16079872
+    },
+    {
+      "month": "2020-01",
+      "transfers": 512,
+      "addresses": 4553728
+    },
+    {
+      "month": "2020-02",
+      "transfers": 459,
+      "addresses": 1928960
+    },
+    {
+      "month": "2020-03",
+      "transfers": 593,
+      "addresses": 5491456
+    },
+    {
+      "month": "2020-04",
+      "transfers": 567,
+      "addresses": 3849728
+    },
+    {
+      "month": "2020-05",
+      "transfers": 498,
+      "addresses": 3254784
+    },
+    {
+      "month": "2020-06",
+      "transfers": 467,
+      "addresses": 3718656
+    },
+    {
+      "month": "2020-07",
+      "transfers": 629,
+      "addresses": 8176896
+    },
+    {
+      "month": "2020-08",
+      "transfers": 598,
+      "addresses": 12493312
+    },
+    {
+      "month": "2020-09",
+      "transfers": 656,
+      "addresses": 2499328
+    },
+    {
+      "month": "2020-10",
+      "transfers": 821,
+      "addresses": 11028352
+    },
+    {
+      "month": "2020-11",
+      "transfers": 1182,
+      "addresses": 6354688
+    },
+    {
+      "month": "2020-12",
+      "transfers": 1177,
+      "addresses": 26115840
+    },
+    {
+      "month": "2021-01",
+      "transfers": 626,
+      "addresses": 10782720
+    },
+    {
+      "month": "2021-02",
+      "transfers": 1471,
+      "addresses": 4255744
+    },
+    {
+      "month": "2021-03",
+      "transfers": 1019,
+      "addresses": 9638912
+    },
+    {
+      "month": "2021-04",
+      "transfers": 749,
+      "addresses": 4823424
+    },
+    {
+      "month": "2021-05",
+      "transfers": 692,
+      "addresses": 7728768
+    },
+    {
+      "month": "2021-06",
+      "transfers": 713,
+      "addresses": 4533248
+    },
+    {
+      "month": "2021-07",
+      "transfers": 767,
+      "addresses": 5837152
+    },
+    {
+      "month": "2021-08",
+      "transfers": 642,
+      "addresses": 4766976
+    },
+    {
+      "month": "2021-09",
+      "transfers": 884,
+      "addresses": 5442304
+    },
+    {
+      "month": "2021-10",
+      "transfers": 824,
+      "addresses": 3152960
+    },
+    {
+      "month": "2021-11",
+      "transfers": 1231,
+      "addresses": 31863168
+    },
+    {
+      "month": "2021-12",
+      "transfers": 1377,
+      "addresses": 6740480
+    },
+    {
+      "month": "2022-01",
+      "transfers": 593,
+      "addresses": 2776192
+    },
+    {
+      "month": "2022-02",
+      "transfers": 521,
+      "addresses": 3824128
+    },
+    {
+      "month": "2022-03",
+      "transfers": 653,
+      "addresses": 5496064
+    },
+    {
+      "month": "2022-04",
+      "transfers": 987,
+      "addresses": 13218816
+    },
+    {
+      "month": "2022-05",
+      "transfers": 806,
+      "addresses": 7685888
+    },
+    {
+      "month": "2022-06",
+      "transfers": 798,
+      "addresses": 10338560
+    },
+    {
+      "month": "2022-07",
+      "transfers": 629,
+      "addresses": 21777920
+    },
+    {
+      "month": "2022-08",
+      "transfers": 755,
+      "addresses": 7744000
+    },
+    {
+      "month": "2022-09",
+      "transfers": 611,
+      "addresses": 24460032
+    },
+    {
+      "month": "2022-10",
+      "transfers": 648,
+      "addresses": 3691316
+    },
+    {
+      "month": "2022-11",
+      "transfers": 831,
+      "addresses": 7545152
+    },
+    {
+      "month": "2022-12",
+      "transfers": 1124,
+      "addresses": 7815424
+    },
+    {
+      "month": "2023-01",
+      "transfers": 685,
+      "addresses": 4574720
+    },
+    {
+      "month": "2023-02",
+      "transfers": 824,
+      "addresses": 3502080
+    },
+    {
+      "month": "2023-03",
+      "transfers": 930,
+      "addresses": 6038272
+    },
+    {
+      "month": "2023-04",
+      "transfers": 1262,
+      "addresses": 5213440
+    },
+    {
+      "month": "2023-05",
+      "transfers": 682,
+      "addresses": 3883008
+    },
+    {
+      "month": "2023-06",
+      "transfers": 692,
+      "addresses": 8187904
+    },
+    {
+      "month": "2023-07",
+      "transfers": 637,
+      "addresses": 7618816
+    },
+    {
+      "month": "2023-08",
+      "transfers": 671,
+      "addresses": 3736832
+    },
+    {
+      "month": "2023-09",
+      "transfers": 699,
+      "addresses": 7412640
+    },
+    {
+      "month": "2023-10",
+      "transfers": 1031,
+      "addresses": 7005952
+    },
+    {
+      "month": "2023-11",
+      "transfers": 974,
+      "addresses": 5667200
+    },
+    {
+      "month": "2023-12",
+      "transfers": 1017,
+      "addresses": 5890176
+    },
+    {
+      "month": "2024-01",
+      "transfers": 680,
+      "addresses": 4825600
+    },
+    {
+      "month": "2024-02",
+      "transfers": 1124,
+      "addresses": 19581056
+    },
+    {
+      "month": "2024-03",
+      "transfers": 1231,
+      "addresses": 11879168
+    },
+    {
+      "month": "2024-04",
+      "transfers": 829,
+      "addresses": 4675328
+    },
+    {
+      "month": "2024-05",
+      "transfers": 873,
+      "addresses": 5336064
+    },
+    {
+      "month": "2024-06",
+      "transfers": 747,
+      "addresses": 5418240
+    },
+    {
+      "month": "2024-07",
+      "transfers": 781,
+      "addresses": 6893568
+    },
+    {
+      "month": "2024-08",
+      "transfers": 821,
+      "addresses": 7739392
+    },
+    {
+      "month": "2024-09",
+      "transfers": 684,
+      "addresses": 3138560
+    },
+    {
+      "month": "2024-10",
+      "transfers": 739,
+      "addresses": 4430848
+    },
+    {
+      "month": "2024-11",
+      "transfers": 808,
+      "addresses": 4501632
+    },
+    {
+      "month": "2024-12",
+      "transfers": 1726,
+      "addresses": 88426316
+    },
+    {
+      "month": "2025-01",
+      "transfers": 953,
+      "addresses": 5238016
+    },
+    {
+      "month": "2025-02",
+      "transfers": 760,
+      "addresses": 10197760
+    },
+    {
+      "month": "2025-03",
+      "transfers": 1048,
+      "addresses": 37339136
+    },
+    {
+      "month": "2025-04",
+      "transfers": 774,
+      "addresses": 13237504
+    },
+    {
+      "month": "2025-05",
+      "transfers": 679,
+      "addresses": 7153408
+    },
+    {
+      "month": "2025-06",
+      "transfers": 743,
+      "addresses": 9984128
+    },
+    {
+      "month": "2025-07",
+      "transfers": 776,
+      "addresses": 2506496
+    },
+    {
+      "month": "2025-08",
+      "transfers": 605,
+      "addresses": 2340480
+    },
+    {
+      "month": "2025-09",
+      "transfers": 781,
+      "addresses": 31737632
+    },
+    {
+      "month": "2025-10",
+      "transfers": 785,
+      "addresses": 5285376
+    },
+    {
+      "month": "2025-11",
+      "transfers": 648,
+      "addresses": 8965376
+    },
+    {
+      "month": "2025-12",
+      "transfers": 1308,
+      "addresses": 18425088
+    },
+    {
+      "month": "2026-01",
+      "transfers": 597,
+      "addresses": 7352576
+    },
+    {
+      "month": "2026-02",
+      "transfers": 778,
+      "addresses": 13057536
+    },
+    {
+      "month": "2026-03",
+      "transfers": 829,
+      "addresses": 3960704
+    },
+    {
+      "month": "2026-04",
+      "transfers": 758,
+      "addresses": 5516544
+    },
+    {
+      "month": "2026-05",
+      "transfers": 683,
+      "addresses": 5989376
+    },
+    {
+      "month": "2026-06",
+      "transfers": 762,
+      "addresses": 14550016
+    },
+    {
+      "month": "2026-07",
+      "transfers": 822,
+      "addresses": 9478016
+    },
+    {
+      "month": "2026-08",
+      "transfers": 816,
+      "addresses": 8191488
+    },
+    {
+      "month": "2026-09",
+      "transfers": 762,
+      "addresses": 4358912
+    },
+    {
+      "month": "2026-10",
+      "transfers": 1004,
+      "addresses": 4108032
+    },
+    {
+      "month": "2026-11",
+      "transfers": 717,
+      "addresses": 3009280
+    },
+    {
+      "month": "2026-12",
+      "transfers": 23,
+      "addresses": 30464
+    }
+  ],
+  "yearly": [
+    {
+      "year": 2009,
+      "transfers": 20,
+      "addresses": 17408
+    },
+    {
+      "year": 2010,
+      "transfers": 5,
+      "addresses": 43264
+    },
+    {
+      "year": 2011,
+      "transfers": 94,
+      "addresses": 3738624
+    },
+    {
+      "year": 2012,
+      "transfers": 122,
+      "addresses": 6683904
+    },
+    {
+      "year": 2013,
+      "transfers": 286,
+      "addresses": 9468416
+    },
+    {
+      "year": 2014,
+      "transfers": 1157,
+      "addresses": 18748672
+    },
+    {
+      "year": 2015,
+      "transfers": 3528,
+      "addresses": 61941504
+    },
+    {
+      "year": 2016,
+      "transfers": 4722,
+      "addresses": 134778880
+    },
+    {
+      "year": 2017,
+      "transfers": 6295,
+      "addresses": 126111360
+    },
+    {
+      "year": 2018,
+      "transfers": 8803,
+      "addresses": 290407424
+    },
+    {
+      "year": 2019,
+      "transfers": 7559,
+      "addresses": 83525696
+    },
+    {
+      "year": 2020,
+      "transfers": 8159,
+      "addresses": 89465728
+    },
+    {
+      "year": 2021,
+      "transfers": 10995,
+      "addresses": 99565856
+    },
+    {
+      "year": 2022,
+      "transfers": 8956,
+      "addresses": 116373492
+    },
+    {
+      "year": 2023,
+      "transfers": 10104,
+      "addresses": 68731040
+    },
+    {
+      "year": 2024,
+      "transfers": 11043,
+      "addresses": 166845772
+    },
+    {
+      "year": 2025,
+      "transfers": 9860,
+      "addresses": 152410400
+    },
+    {
+      "year": 2026,
+      "transfers": 8551,
+      "addresses": 79602944
+    }
+  ],
+  "registryMonthly": [
+    {
+      "month": "2009-10",
+      "registry": "ARIN",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2009-11",
+      "registry": "ARIN",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2009-12",
+      "registry": "ARIN",
+      "transfers": 18,
+      "addresses": 11264
+    },
+    {
+      "month": "2010-06",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 8192
+    },
+    {
+      "month": "2010-11",
+      "registry": "APNIC",
+      "transfers": 3,
+      "addresses": 35072
+    },
+    {
+      "month": "2011-01",
+      "registry": "APNIC",
+      "transfers": 1,
+      "addresses": 6144
+    },
+    {
+      "month": "2011-01",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 512
+    },
+    {
+      "month": "2011-02",
+      "registry": "ARIN",
+      "transfers": 3,
+      "addresses": 66048
+    },
+    {
+      "month": "2011-03",
+      "registry": "APNIC",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "month": "2011-04",
+      "registry": "APNIC",
+      "transfers": 4,
+      "addresses": 199168
+    },
+    {
+      "month": "2011-05",
+      "registry": "APNIC",
+      "transfers": 3,
+      "addresses": 17408
+    },
+    {
+      "month": "2011-05",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 512
+    },
+    {
+      "month": "2011-06",
+      "registry": "APNIC",
+      "transfers": 2,
+      "addresses": 24576
+    },
+    {
+      "month": "2011-06",
+      "registry": "ARIN",
+      "transfers": 32,
+      "addresses": 411904
+    },
+    {
+      "month": "2011-07",
+      "registry": "APNIC",
+      "transfers": 2,
+      "addresses": 1280
+    },
+    {
+      "month": "2011-08",
+      "registry": "APNIC",
+      "transfers": 9,
+      "addresses": 138496
+    },
+    {
+      "month": "2011-08",
+      "registry": "ARIN",
+      "transfers": 9,
+      "addresses": 268032
+    },
+    {
+      "month": "2011-09",
+      "registry": "APNIC",
+      "transfers": 7,
+      "addresses": 126976
+    },
+    {
+      "month": "2011-09",
+      "registry": "ARIN",
+      "transfers": 1,
+      "addresses": 65536
+    },
+    {
+      "month": "2011-10",
+      "registry": "APNIC",
+      "transfers": 4,
+      "addresses": 1261568
+    },
+    {
+      "month": "2011-10",
+      "registry": "ARIN",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2011-11",
+      "registry": "APNIC",
+      "transfers": 4,
+      "addresses": 6912
+    },
+    {
+      "month": "2011-12",
+      "registry": "APNIC",
+      "transfers": 4,
+      "addresses": 24064
+    },
+    {
+      "month": "2011-12",
+      "registry": "ARIN",
+      "transfers": 3,
+      "addresses": 1115136
+    },
+    {
+      "month": "2012-01",
+      "registry": "APNIC",
+      "transfers": 12,
+      "addresses": 385536
+    },
+    {
+      "month": "2012-02",
+      "registry": "APNIC",
+      "transfers": 6,
+      "addresses": 139776
+    },
+    {
+      "month": "2012-02",
+      "registry": "ARIN",
+      "transfers": 8,
+      "addresses": 806912
+    },
+    {
+      "month": "2012-03",
+      "registry": "APNIC",
+      "transfers": 10,
+      "addresses": 58624
+    },
+    {
+      "month": "2012-03",
+      "registry": "ARIN",
+      "transfers": 3,
+      "addresses": 1116160
+    },
+    {
+      "month": "2012-04",
+      "registry": "APNIC",
+      "transfers": 5,
+      "addresses": 73472
+    },
+    {
+      "month": "2012-04",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 131328
+    },
+    {
+      "month": "2012-05",
+      "registry": "APNIC",
+      "transfers": 7,
+      "addresses": 6144
+    },
+    {
+      "month": "2012-05",
+      "registry": "ARIN",
+      "transfers": 6,
+      "addresses": 1118208
+    },
+    {
+      "month": "2012-06",
+      "registry": "APNIC",
+      "transfers": 3,
+      "addresses": 81920
+    },
+    {
+      "month": "2012-07",
+      "registry": "APNIC",
+      "transfers": 9,
+      "addresses": 73472
+    },
+    {
+      "month": "2012-07",
+      "registry": "ARIN",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2012-08",
+      "registry": "APNIC",
+      "transfers": 7,
+      "addresses": 150528
+    },
+    {
+      "month": "2012-08",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 540672
+    },
+    {
+      "month": "2012-09",
+      "registry": "APNIC",
+      "transfers": 3,
+      "addresses": 131840
+    },
+    {
+      "month": "2012-09",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 81920
+    },
+    {
+      "month": "2012-10",
+      "registry": "APNIC",
+      "transfers": 9,
+      "addresses": 380416
+    },
+    {
+      "month": "2012-10",
+      "registry": "RIPE NCC",
+      "transfers": 2,
+      "addresses": 17408
+    },
+    {
+      "month": "2012-11",
+      "registry": "APNIC",
+      "transfers": 4,
+      "addresses": 51456
+    },
+    {
+      "month": "2012-11",
+      "registry": "ARIN",
+      "transfers": 3,
+      "addresses": 1064960
+    },
+    {
+      "month": "2012-11",
+      "registry": "RIPE NCC",
+      "transfers": 6,
+      "addresses": 46080
+    },
+    {
+      "month": "2012-12",
+      "registry": "APNIC",
+      "transfers": 11,
+      "addresses": 222976
+    },
+    {
+      "month": "2012-12",
+      "registry": "RIPE NCC",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2013-01",
+      "registry": "APNIC",
+      "transfers": 7,
+      "addresses": 634880
+    },
+    {
+      "month": "2013-01",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 73728
+    },
+    {
+      "month": "2013-01",
+      "registry": "RIPE NCC",
+      "transfers": 5,
+      "addresses": 41984
+    },
+    {
+      "month": "2013-02",
+      "registry": "APNIC",
+      "transfers": 6,
+      "addresses": 86016
+    },
+    {
+      "month": "2013-02",
+      "registry": "ARIN",
+      "transfers": 5,
+      "addresses": 921856
+    },
+    {
+      "month": "2013-02",
+      "registry": "RIPE NCC",
+      "transfers": 7,
+      "addresses": 22528
+    },
+    {
+      "month": "2013-03",
+      "registry": "APNIC",
+      "transfers": 7,
+      "addresses": 100864
+    },
+    {
+      "month": "2013-03",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 3072
+    },
+    {
+      "month": "2013-03",
+      "registry": "RIPE NCC",
+      "transfers": 3,
+      "addresses": 75776
+    },
+    {
+      "month": "2013-04",
+      "registry": "APNIC",
+      "transfers": 8,
+      "addresses": 262144
+    },
+    {
+      "month": "2013-04",
+      "registry": "RIPE NCC",
+      "transfers": 7,
+      "addresses": 90112
+    },
+    {
+      "month": "2013-05",
+      "registry": "APNIC",
+      "transfers": 14,
+      "addresses": 410112
+    },
+    {
+      "month": "2013-05",
+      "registry": "ARIN",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2013-05",
+      "registry": "RIPE NCC",
+      "transfers": 19,
+      "addresses": 394240
+    },
+    {
+      "month": "2013-06",
+      "registry": "APNIC",
+      "transfers": 8,
+      "addresses": 245504
+    },
+    {
+      "month": "2013-06",
+      "registry": "ARIN",
+      "transfers": 3,
+      "addresses": 1060864
+    },
+    {
+      "month": "2013-06",
+      "registry": "RIPE NCC",
+      "transfers": 10,
+      "addresses": 82944
+    },
+    {
+      "month": "2013-07",
+      "registry": "APNIC",
+      "transfers": 5,
+      "addresses": 91136
+    },
+    {
+      "month": "2013-07",
+      "registry": "RIPE NCC",
+      "transfers": 11,
+      "addresses": 421888
+    },
+    {
+      "month": "2013-08",
+      "registry": "APNIC",
+      "transfers": 8,
+      "addresses": 142848
+    },
+    {
+      "month": "2013-08",
+      "registry": "RIPE NCC",
+      "transfers": 14,
+      "addresses": 169984
+    },
+    {
+      "month": "2013-09",
+      "registry": "APNIC",
+      "transfers": 10,
+      "addresses": 36608
+    },
+    {
+      "month": "2013-09",
+      "registry": "RIPE NCC",
+      "transfers": 12,
+      "addresses": 116736
+    },
+    {
+      "month": "2013-10",
+      "registry": "APNIC",
+      "transfers": 9,
+      "addresses": 111616
+    },
+    {
+      "month": "2013-10",
+      "registry": "ARIN",
+      "transfers": 3,
+      "addresses": 196608
+    },
+    {
+      "month": "2013-10",
+      "registry": "RIPE NCC",
+      "transfers": 25,
+      "addresses": 240640
+    },
+    {
+      "month": "2013-11",
+      "registry": "APNIC",
+      "transfers": 12,
+      "addresses": 165120
+    },
+    {
+      "month": "2013-11",
+      "registry": "ARIN",
+      "transfers": 4,
+      "addresses": 2686976
+    },
+    {
+      "month": "2013-11",
+      "registry": "RIPE NCC",
+      "transfers": 23,
+      "addresses": 244736
+    },
+    {
+      "month": "2013-12",
+      "registry": "APNIC",
+      "transfers": 8,
+      "addresses": 75776
+    },
+    {
+      "month": "2013-12",
+      "registry": "ARIN",
+      "transfers": 10,
+      "addresses": 184320
+    },
+    {
+      "month": "2013-12",
+      "registry": "RIPE NCC",
+      "transfers": 18,
+      "addresses": 75776
+    },
+    {
+      "month": "2014-01",
+      "registry": "APNIC",
+      "transfers": 14,
+      "addresses": 169472
+    },
+    {
+      "month": "2014-01",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 9216
+    },
+    {
+      "month": "2014-01",
+      "registry": "RIPE NCC",
+      "transfers": 23,
+      "addresses": 263168
+    },
+    {
+      "month": "2014-02",
+      "registry": "APNIC",
+      "transfers": 16,
+      "addresses": 868608
+    },
+    {
+      "month": "2014-02",
+      "registry": "ARIN",
+      "transfers": 3,
+      "addresses": 12800
+    },
+    {
+      "month": "2014-02",
+      "registry": "RIPE NCC",
+      "transfers": 52,
+      "addresses": 558080
+    },
+    {
+      "month": "2014-03",
+      "registry": "APNIC",
+      "transfers": 20,
+      "addresses": 324352
+    },
+    {
+      "month": "2014-03",
+      "registry": "RIPE NCC",
+      "transfers": 39,
+      "addresses": 237568
+    },
+    {
+      "month": "2014-04",
+      "registry": "APNIC",
+      "transfers": 16,
+      "addresses": 483328
+    },
+    {
+      "month": "2014-04",
+      "registry": "ARIN",
+      "transfers": 6,
+      "addresses": 38656
+    },
+    {
+      "month": "2014-04",
+      "registry": "RIPE NCC",
+      "transfers": 50,
+      "addresses": 372736
+    },
+    {
+      "month": "2014-05",
+      "registry": "APNIC",
+      "transfers": 13,
+      "addresses": 775424
+    },
+    {
+      "month": "2014-05",
+      "registry": "RIPE NCC",
+      "transfers": 47,
+      "addresses": 863232
+    },
+    {
+      "month": "2014-06",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 412416
+    },
+    {
+      "month": "2014-06",
+      "registry": "ARIN",
+      "transfers": 21,
+      "addresses": 1626112
+    },
+    {
+      "month": "2014-06",
+      "registry": "RIPE NCC",
+      "transfers": 30,
+      "addresses": 261120
+    },
+    {
+      "month": "2014-07",
+      "registry": "APNIC",
+      "transfers": 20,
+      "addresses": 273920
+    },
+    {
+      "month": "2014-07",
+      "registry": "ARIN",
+      "transfers": 5,
+      "addresses": 3072
+    },
+    {
+      "month": "2014-07",
+      "registry": "RIPE NCC",
+      "transfers": 51,
+      "addresses": 858112
+    },
+    {
+      "month": "2014-08",
+      "registry": "APNIC",
+      "transfers": 11,
+      "addresses": 124928
+    },
+    {
+      "month": "2014-08",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 131072
+    },
+    {
+      "month": "2014-08",
+      "registry": "RIPE NCC",
+      "transfers": 98,
+      "addresses": 1293312
+    },
+    {
+      "month": "2014-09",
+      "registry": "APNIC",
+      "transfers": 13,
+      "addresses": 628992
+    },
+    {
+      "month": "2014-09",
+      "registry": "ARIN",
+      "transfers": 4,
+      "addresses": 106496
+    },
+    {
+      "month": "2014-09",
+      "registry": "RIPE NCC",
+      "transfers": 46,
+      "addresses": 503808
+    },
+    {
+      "month": "2014-10",
+      "registry": "APNIC",
+      "transfers": 12,
+      "addresses": 109312
+    },
+    {
+      "month": "2014-10",
+      "registry": "ARIN",
+      "transfers": 2,
+      "addresses": 1052672
+    },
+    {
+      "month": "2014-10",
+      "registry": "RIPE NCC",
+      "transfers": 103,
+      "addresses": 1167616
+    },
+    {
+      "month": "2014-11",
+      "registry": "APNIC",
+      "transfers": 11,
+      "addresses": 89088
+    },
+    {
+      "month": "2014-11",
+      "registry": "ARIN",
+      "transfers": 7,
+      "addresses": 444672
+    },
+    {
+      "month": "2014-11",
+      "registry": "RIPE NCC",
+      "transfers": 135,
+      "addresses": 1936384
+    },
+    {
+      "month": "2014-12",
+      "registry": "APNIC",
+      "transfers": 12,
+      "addresses": 99328
+    },
+    {
+      "month": "2014-12",
+      "registry": "ARIN",
+      "transfers": 6,
+      "addresses": 1320192
+    },
+    {
+      "month": "2014-12",
+      "registry": "RIPE NCC",
+      "transfers": 245,
+      "addresses": 1329408
+    },
+    {
+      "month": "2015-01",
+      "registry": "APNIC",
+      "transfers": 7,
+      "addresses": 35584
+    },
+    {
+      "month": "2015-01",
+      "registry": "ARIN",
+      "transfers": 13,
+      "addresses": 8401152
+    },
+    {
+      "month": "2015-01",
+      "registry": "RIPE NCC",
+      "transfers": 162,
+      "addresses": 549376
+    },
+    {
+      "month": "2015-02",
+      "registry": "APNIC",
+      "transfers": 11,
+      "addresses": 1614080
+    },
+    {
+      "month": "2015-02",
+      "registry": "ARIN",
+      "transfers": 7,
+      "addresses": 4212224
+    },
+    {
+      "month": "2015-02",
+      "registry": "RIPE NCC",
+      "transfers": 332,
+      "addresses": 1004032
+    },
+    {
+      "month": "2015-03",
+      "registry": "APNIC",
+      "transfers": 17,
+      "addresses": 338176
+    },
+    {
+      "month": "2015-03",
+      "registry": "ARIN",
+      "transfers": 15,
+      "addresses": 3032832
+    },
+    {
+      "month": "2015-03",
+      "registry": "RIPE NCC",
+      "transfers": 302,
+      "addresses": 602880
+    },
+    {
+      "month": "2015-04",
+      "registry": "APNIC",
+      "transfers": 16,
+      "addresses": 1198080
+    },
+    {
+      "month": "2015-04",
+      "registry": "ARIN",
+      "transfers": 13,
+      "addresses": 517632
+    },
+    {
+      "month": "2015-04",
+      "registry": "RIPE NCC",
+      "transfers": 245,
+      "addresses": 672768
+    },
+    {
+      "month": "2015-05",
+      "registry": "APNIC",
+      "transfers": 14,
+      "addresses": 1323008
+    },
+    {
+      "month": "2015-05",
+      "registry": "ARIN",
+      "transfers": 40,
+      "addresses": 1369600
+    },
+    {
+      "month": "2015-05",
+      "registry": "RIPE NCC",
+      "transfers": 168,
+      "addresses": 891904
+    },
+    {
+      "month": "2015-06",
+      "registry": "APNIC",
+      "transfers": 17,
+      "addresses": 477696
+    },
+    {
+      "month": "2015-06",
+      "registry": "ARIN",
+      "transfers": 63,
+      "addresses": 496128
+    },
+    {
+      "month": "2015-06",
+      "registry": "RIPE NCC",
+      "transfers": 352,
+      "addresses": 392192
+    },
+    {
+      "month": "2015-07",
+      "registry": "APNIC",
+      "transfers": 14,
+      "addresses": 192768
+    },
+    {
+      "month": "2015-07",
+      "registry": "ARIN",
+      "transfers": 52,
+      "addresses": 442112
+    },
+    {
+      "month": "2015-07",
+      "registry": "RIPE NCC",
+      "transfers": 249,
+      "addresses": 1312000
+    },
+    {
+      "month": "2015-08",
+      "registry": "APNIC",
+      "transfers": 17,
+      "addresses": 373248
+    },
+    {
+      "month": "2015-08",
+      "registry": "ARIN",
+      "transfers": 82,
+      "addresses": 6957568
+    },
+    {
+      "month": "2015-08",
+      "registry": "RIPE NCC",
+      "transfers": 202,
+      "addresses": 482048
+    },
+    {
+      "month": "2015-09",
+      "registry": "APNIC",
+      "transfers": 15,
+      "addresses": 165120
+    },
+    {
+      "month": "2015-09",
+      "registry": "ARIN",
+      "transfers": 69,
+      "addresses": 7171328
+    },
+    {
+      "month": "2015-09",
+      "registry": "RIPE NCC",
+      "transfers": 184,
+      "addresses": 899072
+    },
+    {
+      "month": "2015-10",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 132352
+    },
+    {
+      "month": "2015-10",
+      "registry": "ARIN",
+      "transfers": 58,
+      "addresses": 2679296
+    },
+    {
+      "month": "2015-10",
+      "registry": "RIPE NCC",
+      "transfers": 177,
+      "addresses": 345088
+    },
+    {
+      "month": "2015-11",
+      "registry": "APNIC",
+      "transfers": 27,
+      "addresses": 304128
+    },
+    {
+      "month": "2015-11",
+      "registry": "ARIN",
+      "transfers": 95,
+      "addresses": 8634880
+    },
+    {
+      "month": "2015-11",
+      "registry": "RIPE NCC",
+      "transfers": 144,
+      "addresses": 330240
+    },
+    {
+      "month": "2015-12",
+      "registry": "APNIC",
+      "transfers": 31,
+      "addresses": 425216
+    },
+    {
+      "month": "2015-12",
+      "registry": "ARIN",
+      "transfers": 117,
+      "addresses": 889600
+    },
+    {
+      "month": "2015-12",
+      "registry": "RIPE NCC",
+      "transfers": 179,
+      "addresses": 3076096
+    },
+    {
+      "month": "2016-01",
+      "registry": "APNIC",
+      "transfers": 13,
+      "addresses": 214784
+    },
+    {
+      "month": "2016-01",
+      "registry": "ARIN",
+      "transfers": 68,
+      "addresses": 596992
+    },
+    {
+      "month": "2016-01",
+      "registry": "RIPE NCC",
+      "transfers": 132,
+      "addresses": 262912
+    },
+    {
+      "month": "2016-02",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 1046784
+    },
+    {
+      "month": "2016-02",
+      "registry": "ARIN",
+      "transfers": 114,
+      "addresses": 628224
+    },
+    {
+      "month": "2016-02",
+      "registry": "RIPE NCC",
+      "transfers": 138,
+      "addresses": 635648
+    },
+    {
+      "month": "2016-03",
+      "registry": "APNIC",
+      "transfers": 57,
+      "addresses": 1578496
+    },
+    {
+      "month": "2016-03",
+      "registry": "ARIN",
+      "transfers": 132,
+      "addresses": 2183424
+    },
+    {
+      "month": "2016-03",
+      "registry": "RIPE NCC",
+      "transfers": 147,
+      "addresses": 674560
+    },
+    {
+      "month": "2016-04",
+      "registry": "APNIC",
+      "transfers": 18,
+      "addresses": 342272
+    },
+    {
+      "month": "2016-04",
+      "registry": "ARIN",
+      "transfers": 154,
+      "addresses": 2860544
+    },
+    {
+      "month": "2016-04",
+      "registry": "RIPE NCC",
+      "transfers": 115,
+      "addresses": 294656
+    },
+    {
+      "month": "2016-05",
+      "registry": "APNIC",
+      "transfers": 85,
+      "addresses": 316160
+    },
+    {
+      "month": "2016-05",
+      "registry": "ARIN",
+      "transfers": 176,
+      "addresses": 30389248
+    },
+    {
+      "month": "2016-05",
+      "registry": "RIPE NCC",
+      "transfers": 159,
+      "addresses": 596736
+    },
+    {
+      "month": "2016-06",
+      "registry": "APNIC",
+      "transfers": 62,
+      "addresses": 1258240
+    },
+    {
+      "month": "2016-06",
+      "registry": "ARIN",
+      "transfers": 178,
+      "addresses": 2906880
+    },
+    {
+      "month": "2016-06",
+      "registry": "RIPE NCC",
+      "transfers": 229,
+      "addresses": 998400
+    },
+    {
+      "month": "2016-07",
+      "registry": "APNIC",
+      "transfers": 17,
+      "addresses": 1319680
+    },
+    {
+      "month": "2016-07",
+      "registry": "ARIN",
+      "transfers": 122,
+      "addresses": 628224
+    },
+    {
+      "month": "2016-07",
+      "registry": "RIPE NCC",
+      "transfers": 290,
+      "addresses": 1054464
+    },
+    {
+      "month": "2016-08",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 233216
+    },
+    {
+      "month": "2016-08",
+      "registry": "ARIN",
+      "transfers": 295,
+      "addresses": 65152768
+    },
+    {
+      "month": "2016-08",
+      "registry": "RIPE NCC",
+      "transfers": 162,
+      "addresses": 872192
+    },
+    {
+      "month": "2016-09",
+      "registry": "APNIC",
+      "transfers": 81,
+      "addresses": 448768
+    },
+    {
+      "month": "2016-09",
+      "registry": "ARIN",
+      "transfers": 191,
+      "addresses": 6228992
+    },
+    {
+      "month": "2016-09",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 16384
+    },
+    {
+      "month": "2016-09",
+      "registry": "RIPE NCC",
+      "transfers": 139,
+      "addresses": 651264
+    },
+    {
+      "month": "2016-10",
+      "registry": "APNIC",
+      "transfers": 96,
+      "addresses": 221184
+    },
+    {
+      "month": "2016-10",
+      "registry": "ARIN",
+      "transfers": 160,
+      "addresses": 3009536
+    },
+    {
+      "month": "2016-10",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 32768
+    },
+    {
+      "month": "2016-10",
+      "registry": "RIPE NCC",
+      "transfers": 189,
+      "addresses": 1747200
+    },
+    {
+      "month": "2016-11",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 851456
+    },
+    {
+      "month": "2016-11",
+      "registry": "ARIN",
+      "transfers": 126,
+      "addresses": 1046528
+    },
+    {
+      "month": "2016-11",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2016-11",
+      "registry": "RIPE NCC",
+      "transfers": 219,
+      "addresses": 784640
+    },
+    {
+      "month": "2016-12",
+      "registry": "APNIC",
+      "transfers": 29,
+      "addresses": 466432
+    },
+    {
+      "month": "2016-12",
+      "registry": "ARIN",
+      "transfers": 171,
+      "addresses": 1339648
+    },
+    {
+      "month": "2016-12",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 6144
+    },
+    {
+      "month": "2016-12",
+      "registry": "RIPE NCC",
+      "transfers": 375,
+      "addresses": 878336
+    },
+    {
+      "month": "2017-01",
+      "registry": "APNIC",
+      "transfers": 25,
+      "addresses": 270592
+    },
+    {
+      "month": "2017-01",
+      "registry": "ARIN",
+      "transfers": 137,
+      "addresses": 5811200
+    },
+    {
+      "month": "2017-01",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2017-01",
+      "registry": "RIPE NCC",
+      "transfers": 122,
+      "addresses": 772096
+    },
+    {
+      "month": "2017-02",
+      "registry": "APNIC",
+      "transfers": 21,
+      "addresses": 391936
+    },
+    {
+      "month": "2017-02",
+      "registry": "ARIN",
+      "transfers": 97,
+      "addresses": 2195200
+    },
+    {
+      "month": "2017-02",
+      "registry": "RIPE NCC",
+      "transfers": 148,
+      "addresses": 527104
+    },
+    {
+      "month": "2017-03",
+      "registry": "APNIC",
+      "transfers": 46,
+      "addresses": 144128
+    },
+    {
+      "month": "2017-03",
+      "registry": "ARIN",
+      "transfers": 396,
+      "addresses": 2790400
+    },
+    {
+      "month": "2017-03",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 8192
+    },
+    {
+      "month": "2017-03",
+      "registry": "RIPE NCC",
+      "transfers": 186,
+      "addresses": 741632
+    },
+    {
+      "month": "2017-04",
+      "registry": "APNIC",
+      "transfers": 40,
+      "addresses": 207872
+    },
+    {
+      "month": "2017-04",
+      "registry": "ARIN",
+      "transfers": 226,
+      "addresses": 7557888
+    },
+    {
+      "month": "2017-04",
+      "registry": "RIPE NCC",
+      "transfers": 172,
+      "addresses": 518272
+    },
+    {
+      "month": "2017-05",
+      "registry": "APNIC",
+      "transfers": 107,
+      "addresses": 571904
+    },
+    {
+      "month": "2017-05",
+      "registry": "ARIN",
+      "transfers": 162,
+      "addresses": 883456
+    },
+    {
+      "month": "2017-05",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 16384
+    },
+    {
+      "month": "2017-05",
+      "registry": "RIPE NCC",
+      "transfers": 129,
+      "addresses": 675072
+    },
+    {
+      "month": "2017-06",
+      "registry": "APNIC",
+      "transfers": 237,
+      "addresses": 728832
+    },
+    {
+      "month": "2017-06",
+      "registry": "ARIN",
+      "transfers": 592,
+      "addresses": 33907456
+    },
+    {
+      "month": "2017-06",
+      "registry": "RIPE NCC",
+      "transfers": 176,
+      "addresses": 1152512
+    },
+    {
+      "month": "2017-07",
+      "registry": "APNIC",
+      "transfers": 87,
+      "addresses": 278016
+    },
+    {
+      "month": "2017-07",
+      "registry": "ARIN",
+      "transfers": 348,
+      "addresses": 5393920
+    },
+    {
+      "month": "2017-07",
+      "registry": "RIPE NCC",
+      "transfers": 162,
+      "addresses": 441600
+    },
+    {
+      "month": "2017-08",
+      "registry": "APNIC",
+      "transfers": 34,
+      "addresses": 741888
+    },
+    {
+      "month": "2017-08",
+      "registry": "ARIN",
+      "transfers": 240,
+      "addresses": 7935744
+    },
+    {
+      "month": "2017-08",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 9216
+    },
+    {
+      "month": "2017-08",
+      "registry": "RIPE NCC",
+      "transfers": 168,
+      "addresses": 552320
+    },
+    {
+      "month": "2017-09",
+      "registry": "APNIC",
+      "transfers": 24,
+      "addresses": 278528
+    },
+    {
+      "month": "2017-09",
+      "registry": "ARIN",
+      "transfers": 192,
+      "addresses": 3818752
+    },
+    {
+      "month": "2017-09",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 32768
+    },
+    {
+      "month": "2017-09",
+      "registry": "RIPE NCC",
+      "transfers": 225,
+      "addresses": 675840
+    },
+    {
+      "month": "2017-10",
+      "registry": "APNIC",
+      "transfers": 25,
+      "addresses": 633600
+    },
+    {
+      "month": "2017-10",
+      "registry": "ARIN",
+      "transfers": 160,
+      "addresses": 15391488
+    },
+    {
+      "month": "2017-10",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 16384
+    },
+    {
+      "month": "2017-10",
+      "registry": "RIPE NCC",
+      "transfers": 287,
+      "addresses": 4061440
+    },
+    {
+      "month": "2017-11",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 473600
+    },
+    {
+      "month": "2017-11",
+      "registry": "ARIN",
+      "transfers": 261,
+      "addresses": 4722176
+    },
+    {
+      "month": "2017-11",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 8192
+    },
+    {
+      "month": "2017-11",
+      "registry": "RIPE NCC",
+      "transfers": 349,
+      "addresses": 11889664
+    },
+    {
+      "month": "2017-12",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 407040
+    },
+    {
+      "month": "2017-12",
+      "registry": "ARIN",
+      "transfers": 219,
+      "addresses": 5465344
+    },
+    {
+      "month": "2017-12",
+      "registry": "RIPE NCC",
+      "transfers": 438,
+      "addresses": 3010688
+    },
+    {
+      "month": "2018-01",
+      "registry": "APNIC",
+      "transfers": 31,
+      "addresses": 425216
+    },
+    {
+      "month": "2018-01",
+      "registry": "ARIN",
+      "transfers": 214,
+      "addresses": 3327232
+    },
+    {
+      "month": "2018-01",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 14336
+    },
+    {
+      "month": "2018-01",
+      "registry": "RIPE NCC",
+      "transfers": 180,
+      "addresses": 413184
+    },
+    {
+      "month": "2018-02",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 12288
+    },
+    {
+      "month": "2018-02",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 357888
+    },
+    {
+      "month": "2018-02",
+      "registry": "ARIN",
+      "transfers": 409,
+      "addresses": 47040768
+    },
+    {
+      "month": "2018-02",
+      "registry": "RIPE NCC",
+      "transfers": 306,
+      "addresses": 1040896
+    },
+    {
+      "month": "2018-03",
+      "registry": "APNIC",
+      "transfers": 21,
+      "addresses": 248576
+    },
+    {
+      "month": "2018-03",
+      "registry": "ARIN",
+      "transfers": 275,
+      "addresses": 5638912
+    },
+    {
+      "month": "2018-03",
+      "registry": "RIPE NCC",
+      "transfers": 245,
+      "addresses": 838144
+    },
+    {
+      "month": "2018-04",
+      "registry": "APNIC",
+      "transfers": 39,
+      "addresses": 6231808
+    },
+    {
+      "month": "2018-04",
+      "registry": "ARIN",
+      "transfers": 249,
+      "addresses": 3394560
+    },
+    {
+      "month": "2018-04",
+      "registry": "RIPE NCC",
+      "transfers": 346,
+      "addresses": 1308800
+    },
+    {
+      "month": "2018-05",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 82944
+    },
+    {
+      "month": "2018-05",
+      "registry": "ARIN",
+      "transfers": 249,
+      "addresses": 4741120
+    },
+    {
+      "month": "2018-05",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2018-05",
+      "registry": "RIPE NCC",
+      "transfers": 231,
+      "addresses": 781824
+    },
+    {
+      "month": "2018-06",
+      "registry": "APNIC",
+      "transfers": 21,
+      "addresses": 611840
+    },
+    {
+      "month": "2018-06",
+      "registry": "ARIN",
+      "transfers": 222,
+      "addresses": 9785344
+    },
+    {
+      "month": "2018-06",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 10240
+    },
+    {
+      "month": "2018-06",
+      "registry": "RIPE NCC",
+      "transfers": 288,
+      "addresses": 1731328
+    },
+    {
+      "month": "2018-07",
+      "registry": "APNIC",
+      "transfers": 35,
+      "addresses": 605696
+    },
+    {
+      "month": "2018-07",
+      "registry": "ARIN",
+      "transfers": 456,
+      "addresses": 60123648
+    },
+    {
+      "month": "2018-07",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 10240
+    },
+    {
+      "month": "2018-07",
+      "registry": "RIPE NCC",
+      "transfers": 231,
+      "addresses": 2252160
+    },
+    {
+      "month": "2018-08",
+      "registry": "APNIC",
+      "transfers": 23,
+      "addresses": 226048
+    },
+    {
+      "month": "2018-08",
+      "registry": "ARIN",
+      "transfers": 286,
+      "addresses": 7170560
+    },
+    {
+      "month": "2018-08",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2018-08",
+      "registry": "RIPE NCC",
+      "transfers": 284,
+      "addresses": 1547776
+    },
+    {
+      "month": "2018-09",
+      "registry": "AFRINIC",
+      "transfers": 8,
+      "addresses": 156928
+    },
+    {
+      "month": "2018-09",
+      "registry": "APNIC",
+      "transfers": 30,
+      "addresses": 581376
+    },
+    {
+      "month": "2018-09",
+      "registry": "ARIN",
+      "transfers": 742,
+      "addresses": 45552896
+    },
+    {
+      "month": "2018-09",
+      "registry": "RIPE NCC",
+      "transfers": 274,
+      "addresses": 668416
+    },
+    {
+      "month": "2018-10",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2018-10",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 611072
+    },
+    {
+      "month": "2018-10",
+      "registry": "ARIN",
+      "transfers": 475,
+      "addresses": 17891072
+    },
+    {
+      "month": "2018-10",
+      "registry": "LACNIC",
+      "transfers": 10,
+      "addresses": 30720
+    },
+    {
+      "month": "2018-10",
+      "registry": "RIPE NCC",
+      "transfers": 343,
+      "addresses": 1315840
+    },
+    {
+      "month": "2018-11",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2018-11",
+      "registry": "APNIC",
+      "transfers": 19,
+      "addresses": 52224
+    },
+    {
+      "month": "2018-11",
+      "registry": "ARIN",
+      "transfers": 769,
+      "addresses": 51710464
+    },
+    {
+      "month": "2018-11",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 12288
+    },
+    {
+      "month": "2018-11",
+      "registry": "RIPE NCC",
+      "transfers": 578,
+      "addresses": 3313664
+    },
+    {
+      "month": "2018-12",
+      "registry": "APNIC",
+      "transfers": 25,
+      "addresses": 134912
+    },
+    {
+      "month": "2018-12",
+      "registry": "ARIN",
+      "transfers": 189,
+      "addresses": 3337216
+    },
+    {
+      "month": "2018-12",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 3072
+    },
+    {
+      "month": "2018-12",
+      "registry": "RIPE NCC",
+      "transfers": 603,
+      "addresses": 5051648
+    },
+    {
+      "month": "2019-01",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 8192
+    },
+    {
+      "month": "2019-01",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 312576
+    },
+    {
+      "month": "2019-01",
+      "registry": "ARIN",
+      "transfers": 168,
+      "addresses": 1117184
+    },
+    {
+      "month": "2019-01",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 7168
+    },
+    {
+      "month": "2019-01",
+      "registry": "RIPE NCC",
+      "transfers": 208,
+      "addresses": 1468672
+    },
+    {
+      "month": "2019-02",
+      "registry": "AFRINIC",
+      "transfers": 10,
+      "addresses": 180736
+    },
+    {
+      "month": "2019-02",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 273152
+    },
+    {
+      "month": "2019-02",
+      "registry": "ARIN",
+      "transfers": 119,
+      "addresses": 785920
+    },
+    {
+      "month": "2019-02",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 5120
+    },
+    {
+      "month": "2019-02",
+      "registry": "RIPE NCC",
+      "transfers": 349,
+      "addresses": 1419520
+    },
+    {
+      "month": "2019-03",
+      "registry": "APNIC",
+      "transfers": 34,
+      "addresses": 290304
+    },
+    {
+      "month": "2019-03",
+      "registry": "ARIN",
+      "transfers": 201,
+      "addresses": 7472384
+    },
+    {
+      "month": "2019-03",
+      "registry": "RIPE NCC",
+      "transfers": 433,
+      "addresses": 4608768
+    },
+    {
+      "month": "2019-04",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2019-04",
+      "registry": "APNIC",
+      "transfers": 25,
+      "addresses": 624896
+    },
+    {
+      "month": "2019-04",
+      "registry": "ARIN",
+      "transfers": 272,
+      "addresses": 7589376
+    },
+    {
+      "month": "2019-04",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 3072
+    },
+    {
+      "month": "2019-04",
+      "registry": "RIPE NCC",
+      "transfers": 439,
+      "addresses": 2538496
+    },
+    {
+      "month": "2019-05",
+      "registry": "APNIC",
+      "transfers": 21,
+      "addresses": 323328
+    },
+    {
+      "month": "2019-05",
+      "registry": "ARIN",
+      "transfers": 495,
+      "addresses": 8644352
+    },
+    {
+      "month": "2019-05",
+      "registry": "LACNIC",
+      "transfers": 9,
+      "addresses": 17408
+    },
+    {
+      "month": "2019-05",
+      "registry": "RIPE NCC",
+      "transfers": 321,
+      "addresses": 1082880
+    },
+    {
+      "month": "2019-06",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "month": "2019-06",
+      "registry": "APNIC",
+      "transfers": 20,
+      "addresses": 307968
+    },
+    {
+      "month": "2019-06",
+      "registry": "ARIN",
+      "transfers": 260,
+      "addresses": 2142208
+    },
+    {
+      "month": "2019-06",
+      "registry": "LACNIC",
+      "transfers": 11,
+      "addresses": 16384
+    },
+    {
+      "month": "2019-06",
+      "registry": "RIPE NCC",
+      "transfers": 311,
+      "addresses": 2568704
+    },
+    {
+      "month": "2019-07",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 4352
+    },
+    {
+      "month": "2019-07",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 373504
+    },
+    {
+      "month": "2019-07",
+      "registry": "ARIN",
+      "transfers": 151,
+      "addresses": 6369280
+    },
+    {
+      "month": "2019-07",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 7424
+    },
+    {
+      "month": "2019-07",
+      "registry": "RIPE NCC",
+      "transfers": 202,
+      "addresses": 479744
+    },
+    {
+      "month": "2019-08",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 262144
+    },
+    {
+      "month": "2019-08",
+      "registry": "APNIC",
+      "transfers": 42,
+      "addresses": 495872
+    },
+    {
+      "month": "2019-08",
+      "registry": "ARIN",
+      "transfers": 183,
+      "addresses": 1120512
+    },
+    {
+      "month": "2019-08",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 9216
+    },
+    {
+      "month": "2019-08",
+      "registry": "RIPE NCC",
+      "transfers": 445,
+      "addresses": 2201024
+    },
+    {
+      "month": "2019-09",
+      "registry": "APNIC",
+      "transfers": 35,
+      "addresses": 238080
+    },
+    {
+      "month": "2019-09",
+      "registry": "ARIN",
+      "transfers": 169,
+      "addresses": 1266688
+    },
+    {
+      "month": "2019-09",
+      "registry": "LACNIC",
+      "transfers": 11,
+      "addresses": 37888
+    },
+    {
+      "month": "2019-09",
+      "registry": "RIPE NCC",
+      "transfers": 268,
+      "addresses": 550144
+    },
+    {
+      "month": "2019-10",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "month": "2019-10",
+      "registry": "APNIC",
+      "transfers": 34,
+      "addresses": 360704
+    },
+    {
+      "month": "2019-10",
+      "registry": "ARIN",
+      "transfers": 241,
+      "addresses": 5949696
+    },
+    {
+      "month": "2019-10",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 3072
+    },
+    {
+      "month": "2019-10",
+      "registry": "RIPE NCC",
+      "transfers": 369,
+      "addresses": 1135744
+    },
+    {
+      "month": "2019-11",
+      "registry": "APNIC",
+      "transfers": 40,
+      "addresses": 412416
+    },
+    {
+      "month": "2019-11",
+      "registry": "ARIN",
+      "transfers": 186,
+      "addresses": 986368
+    },
+    {
+      "month": "2019-11",
+      "registry": "LACNIC",
+      "transfers": 6,
+      "addresses": 10240
+    },
+    {
+      "month": "2019-11",
+      "registry": "RIPE NCC",
+      "transfers": 344,
+      "addresses": 1360384
+    },
+    {
+      "month": "2019-12",
+      "registry": "APNIC",
+      "transfers": 33,
+      "addresses": 514816
+    },
+    {
+      "month": "2019-12",
+      "registry": "ARIN",
+      "transfers": 221,
+      "addresses": 6838272
+    },
+    {
+      "month": "2019-12",
+      "registry": "LACNIC",
+      "transfers": 4,
+      "addresses": 11264
+    },
+    {
+      "month": "2019-12",
+      "registry": "RIPE NCC",
+      "transfers": 756,
+      "addresses": 8715520
+    },
+    {
+      "month": "2020-01",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2020-01",
+      "registry": "APNIC",
+      "transfers": 20,
+      "addresses": 469504
+    },
+    {
+      "month": "2020-01",
+      "registry": "ARIN",
+      "transfers": 263,
+      "addresses": 3147264
+    },
+    {
+      "month": "2020-01",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 19456
+    },
+    {
+      "month": "2020-01",
+      "registry": "RIPE NCC",
+      "transfers": 223,
+      "addresses": 915456
+    },
+    {
+      "month": "2020-02",
+      "registry": "AFRINIC",
+      "transfers": 3,
+      "addresses": 77824
+    },
+    {
+      "month": "2020-02",
+      "registry": "APNIC",
+      "transfers": 26,
+      "addresses": 369408
+    },
+    {
+      "month": "2020-02",
+      "registry": "ARIN",
+      "transfers": 188,
+      "addresses": 820736
+    },
+    {
+      "month": "2020-02",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 25600
+    },
+    {
+      "month": "2020-02",
+      "registry": "RIPE NCC",
+      "transfers": 237,
+      "addresses": 635392
+    },
+    {
+      "month": "2020-03",
+      "registry": "AFRINIC",
+      "transfers": 4,
+      "addresses": 13312
+    },
+    {
+      "month": "2020-03",
+      "registry": "APNIC",
+      "transfers": 30,
+      "addresses": 266240
+    },
+    {
+      "month": "2020-03",
+      "registry": "ARIN",
+      "transfers": 185,
+      "addresses": 2927616
+    },
+    {
+      "month": "2020-03",
+      "registry": "LACNIC",
+      "transfers": 4,
+      "addresses": 17408
+    },
+    {
+      "month": "2020-03",
+      "registry": "RIPE NCC",
+      "transfers": 370,
+      "addresses": 2266880
+    },
+    {
+      "month": "2020-04",
+      "registry": "AFRINIC",
+      "transfers": 4,
+      "addresses": 3840
+    },
+    {
+      "month": "2020-04",
+      "registry": "APNIC",
+      "transfers": 20,
+      "addresses": 97024
+    },
+    {
+      "month": "2020-04",
+      "registry": "ARIN",
+      "transfers": 202,
+      "addresses": 2932480
+    },
+    {
+      "month": "2020-04",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2020-04",
+      "registry": "RIPE NCC",
+      "transfers": 340,
+      "addresses": 812288
+    },
+    {
+      "month": "2020-05",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 14336
+    },
+    {
+      "month": "2020-05",
+      "registry": "APNIC",
+      "transfers": 14,
+      "addresses": 161280
+    },
+    {
+      "month": "2020-05",
+      "registry": "ARIN",
+      "transfers": 187,
+      "addresses": 2189568
+    },
+    {
+      "month": "2020-05",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 4096
+    },
+    {
+      "month": "2020-05",
+      "registry": "RIPE NCC",
+      "transfers": 293,
+      "addresses": 885504
+    },
+    {
+      "month": "2020-06",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 1048576
+    },
+    {
+      "month": "2020-06",
+      "registry": "APNIC",
+      "transfers": 19,
+      "addresses": 536320
+    },
+    {
+      "month": "2020-06",
+      "registry": "ARIN",
+      "transfers": 141,
+      "addresses": 1381888
+    },
+    {
+      "month": "2020-06",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2020-06",
+      "registry": "RIPE NCC",
+      "transfers": 305,
+      "addresses": 749824
+    },
+    {
+      "month": "2020-07",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2020-07",
+      "registry": "APNIC",
+      "transfers": 31,
+      "addresses": 503040
+    },
+    {
+      "month": "2020-07",
+      "registry": "ARIN",
+      "transfers": 194,
+      "addresses": 4225280
+    },
+    {
+      "month": "2020-07",
+      "registry": "RIPE NCC",
+      "transfers": 403,
+      "addresses": 3444480
+    },
+    {
+      "month": "2020-08",
+      "registry": "APNIC",
+      "transfers": 26,
+      "addresses": 8612352
+    },
+    {
+      "month": "2020-08",
+      "registry": "ARIN",
+      "transfers": 217,
+      "addresses": 3034880
+    },
+    {
+      "month": "2020-08",
+      "registry": "LACNIC",
+      "transfers": 6,
+      "addresses": 43008
+    },
+    {
+      "month": "2020-08",
+      "registry": "RIPE NCC",
+      "transfers": 349,
+      "addresses": 803072
+    },
+    {
+      "month": "2020-09",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 33792
+    },
+    {
+      "month": "2020-09",
+      "registry": "APNIC",
+      "transfers": 33,
+      "addresses": 268288
+    },
+    {
+      "month": "2020-09",
+      "registry": "ARIN",
+      "transfers": 177,
+      "addresses": 1229312
+    },
+    {
+      "month": "2020-09",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 11776
+    },
+    {
+      "month": "2020-09",
+      "registry": "RIPE NCC",
+      "transfers": 439,
+      "addresses": 956160
+    },
+    {
+      "month": "2020-10",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 12288
+    },
+    {
+      "month": "2020-10",
+      "registry": "APNIC",
+      "transfers": 122,
+      "addresses": 4474624
+    },
+    {
+      "month": "2020-10",
+      "registry": "ARIN",
+      "transfers": 200,
+      "addresses": 4825088
+    },
+    {
+      "month": "2020-10",
+      "registry": "LACNIC",
+      "transfers": 7,
+      "addresses": 17152
+    },
+    {
+      "month": "2020-10",
+      "registry": "RIPE NCC",
+      "transfers": 491,
+      "addresses": 1699200
+    },
+    {
+      "month": "2020-11",
+      "registry": "APNIC",
+      "transfers": 85,
+      "addresses": 809728
+    },
+    {
+      "month": "2020-11",
+      "registry": "ARIN",
+      "transfers": 333,
+      "addresses": 1908736
+    },
+    {
+      "month": "2020-11",
+      "registry": "LACNIC",
+      "transfers": 4,
+      "addresses": 4096
+    },
+    {
+      "month": "2020-11",
+      "registry": "RIPE NCC",
+      "transfers": 760,
+      "addresses": 3632128
+    },
+    {
+      "month": "2020-12",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2020-12",
+      "registry": "APNIC",
+      "transfers": 48,
+      "addresses": 251648
+    },
+    {
+      "month": "2020-12",
+      "registry": "ARIN",
+      "transfers": 242,
+      "addresses": 23566848
+    },
+    {
+      "month": "2020-12",
+      "registry": "LACNIC",
+      "transfers": 4,
+      "addresses": 6400
+    },
+    {
+      "month": "2020-12",
+      "registry": "RIPE NCC",
+      "transfers": 882,
+      "addresses": 2286848
+    },
+    {
+      "month": "2021-01",
+      "registry": "APNIC",
+      "transfers": 113,
+      "addresses": 374272
+    },
+    {
+      "month": "2021-01",
+      "registry": "ARIN",
+      "transfers": 297,
+      "addresses": 10026496
+    },
+    {
+      "month": "2021-01",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 11264
+    },
+    {
+      "month": "2021-01",
+      "registry": "RIPE NCC",
+      "transfers": 213,
+      "addresses": 370688
+    },
+    {
+      "month": "2021-02",
+      "registry": "APNIC",
+      "transfers": 34,
+      "addresses": 197888
+    },
+    {
+      "month": "2021-02",
+      "registry": "ARIN",
+      "transfers": 1150,
+      "addresses": 3136256
+    },
+    {
+      "month": "2021-02",
+      "registry": "LACNIC",
+      "transfers": 3,
+      "addresses": 18432
+    },
+    {
+      "month": "2021-02",
+      "registry": "RIPE NCC",
+      "transfers": 284,
+      "addresses": 903168
+    },
+    {
+      "month": "2021-03",
+      "registry": "AFRINIC",
+      "transfers": 5,
+      "addresses": 3135744
+    },
+    {
+      "month": "2021-03",
+      "registry": "APNIC",
+      "transfers": 58,
+      "addresses": 452864
+    },
+    {
+      "month": "2021-03",
+      "registry": "ARIN",
+      "transfers": 260,
+      "addresses": 1940736
+    },
+    {
+      "month": "2021-03",
+      "registry": "LACNIC",
+      "transfers": 4,
+      "addresses": 10240
+    },
+    {
+      "month": "2021-03",
+      "registry": "RIPE NCC",
+      "transfers": 692,
+      "addresses": 4099328
+    },
+    {
+      "month": "2021-04",
+      "registry": "APNIC",
+      "transfers": 39,
+      "addresses": 113152
+    },
+    {
+      "month": "2021-04",
+      "registry": "ARIN",
+      "transfers": 258,
+      "addresses": 3077120
+    },
+    {
+      "month": "2021-04",
+      "registry": "LACNIC",
+      "transfers": 10,
+      "addresses": 12032
+    },
+    {
+      "month": "2021-04",
+      "registry": "RIPE NCC",
+      "transfers": 442,
+      "addresses": 1621120
+    },
+    {
+      "month": "2021-05",
+      "registry": "APNIC",
+      "transfers": 23,
+      "addresses": 422144
+    },
+    {
+      "month": "2021-05",
+      "registry": "ARIN",
+      "transfers": 225,
+      "addresses": 6260992
+    },
+    {
+      "month": "2021-05",
+      "registry": "LACNIC",
+      "transfers": 2,
+      "addresses": 33024
+    },
+    {
+      "month": "2021-05",
+      "registry": "RIPE NCC",
+      "transfers": 442,
+      "addresses": 1012608
+    },
+    {
+      "month": "2021-06",
+      "registry": "AFRINIC",
+      "transfers": 3,
+      "addresses": 11264
+    },
+    {
+      "month": "2021-06",
+      "registry": "APNIC",
+      "transfers": 36,
+      "addresses": 1126656
+    },
+    {
+      "month": "2021-06",
+      "registry": "ARIN",
+      "transfers": 170,
+      "addresses": 979968
+    },
+    {
+      "month": "2021-06",
+      "registry": "LACNIC",
+      "transfers": 8,
+      "addresses": 4608
+    },
+    {
+      "month": "2021-06",
+      "registry": "RIPE NCC",
+      "transfers": 496,
+      "addresses": 2410752
+    },
+    {
+      "month": "2021-07",
+      "registry": "AFRINIC",
+      "transfers": 3,
+      "addresses": 23296
+    },
+    {
+      "month": "2021-07",
+      "registry": "APNIC",
+      "transfers": 77,
+      "addresses": 269568
+    },
+    {
+      "month": "2021-07",
+      "registry": "ARIN",
+      "transfers": 258,
+      "addresses": 3097856
+    },
+    {
+      "month": "2021-07",
+      "registry": "LACNIC",
+      "transfers": 7,
+      "addresses": 4352
+    },
+    {
+      "month": "2021-07",
+      "registry": "RIPE NCC",
+      "transfers": 422,
+      "addresses": 2442080
+    },
+    {
+      "month": "2021-08",
+      "registry": "AFRINIC",
+      "transfers": 3,
+      "addresses": 252160
+    },
+    {
+      "month": "2021-08",
+      "registry": "APNIC",
+      "transfers": 41,
+      "addresses": 1093120
+    },
+    {
+      "month": "2021-08",
+      "registry": "ARIN",
+      "transfers": 129,
+      "addresses": 537600
+    },
+    {
+      "month": "2021-08",
+      "registry": "LACNIC",
+      "transfers": 11,
+      "addresses": 24576
+    },
+    {
+      "month": "2021-08",
+      "registry": "RIPE NCC",
+      "transfers": 458,
+      "addresses": 2859520
+    },
+    {
+      "month": "2021-09",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 4096
+    },
+    {
+      "month": "2021-09",
+      "registry": "APNIC",
+      "transfers": 41,
+      "addresses": 642048
+    },
+    {
+      "month": "2021-09",
+      "registry": "ARIN",
+      "transfers": 228,
+      "addresses": 3063552
+    },
+    {
+      "month": "2021-09",
+      "registry": "LACNIC",
+      "transfers": 19,
+      "addresses": 50944
+    },
+    {
+      "month": "2021-09",
+      "registry": "RIPE NCC",
+      "transfers": 595,
+      "addresses": 1681664
+    },
+    {
+      "month": "2021-10",
+      "registry": "APNIC",
+      "transfers": 37,
+      "addresses": 81152
+    },
+    {
+      "month": "2021-10",
+      "registry": "ARIN",
+      "transfers": 205,
+      "addresses": 1742080
+    },
+    {
+      "month": "2021-10",
+      "registry": "LACNIC",
+      "transfers": 4,
+      "addresses": 9984
+    },
+    {
+      "month": "2021-10",
+      "registry": "RIPE NCC",
+      "transfers": 578,
+      "addresses": 1319744
+    },
+    {
+      "month": "2021-11",
+      "registry": "AFRINIC",
+      "transfers": 4,
+      "addresses": 20992
+    },
+    {
+      "month": "2021-11",
+      "registry": "APNIC",
+      "transfers": 33,
+      "addresses": 1251328
+    },
+    {
+      "month": "2021-11",
+      "registry": "ARIN",
+      "transfers": 252,
+      "addresses": 29429248
+    },
+    {
+      "month": "2021-11",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 4352
+    },
+    {
+      "month": "2021-11",
+      "registry": "RIPE NCC",
+      "transfers": 937,
+      "addresses": 1157248
+    },
+    {
+      "month": "2021-12",
+      "registry": "APNIC",
+      "transfers": 37,
+      "addresses": 1283072
+    },
+    {
+      "month": "2021-12",
+      "registry": "ARIN",
+      "transfers": 311,
+      "addresses": 3959296
+    },
+    {
+      "month": "2021-12",
+      "registry": "LACNIC",
+      "transfers": 9,
+      "addresses": 23808
+    },
+    {
+      "month": "2021-12",
+      "registry": "RIPE NCC",
+      "transfers": 1020,
+      "addresses": 1474304
+    },
+    {
+      "month": "2022-01",
+      "registry": "AFRINIC",
+      "transfers": 11,
+      "addresses": 83456
+    },
+    {
+      "month": "2022-01",
+      "registry": "APNIC",
+      "transfers": 47,
+      "addresses": 317952
+    },
+    {
+      "month": "2022-01",
+      "registry": "ARIN",
+      "transfers": 236,
+      "addresses": 1938944
+    },
+    {
+      "month": "2022-01",
+      "registry": "LACNIC",
+      "transfers": 6,
+      "addresses": 8448
+    },
+    {
+      "month": "2022-01",
+      "registry": "RIPE NCC",
+      "transfers": 293,
+      "addresses": 427392
+    },
+    {
+      "month": "2022-02",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 23552
+    },
+    {
+      "month": "2022-02",
+      "registry": "APNIC",
+      "transfers": 62,
+      "addresses": 533248
+    },
+    {
+      "month": "2022-02",
+      "registry": "ARIN",
+      "transfers": 156,
+      "addresses": 2458112
+    },
+    {
+      "month": "2022-02",
+      "registry": "LACNIC",
+      "transfers": 11,
+      "addresses": 14592
+    },
+    {
+      "month": "2022-02",
+      "registry": "RIPE NCC",
+      "transfers": 291,
+      "addresses": 794624
+    },
+    {
+      "month": "2022-03",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 86016
+    },
+    {
+      "month": "2022-03",
+      "registry": "APNIC",
+      "transfers": 32,
+      "addresses": 68864
+    },
+    {
+      "month": "2022-03",
+      "registry": "ARIN",
+      "transfers": 279,
+      "addresses": 4503040
+    },
+    {
+      "month": "2022-03",
+      "registry": "LACNIC",
+      "transfers": 9,
+      "addresses": 11008
+    },
+    {
+      "month": "2022-03",
+      "registry": "RIPE NCC",
+      "transfers": 332,
+      "addresses": 827136
+    },
+    {
+      "month": "2022-04",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 1280
+    },
+    {
+      "month": "2022-04",
+      "registry": "APNIC",
+      "transfers": 45,
+      "addresses": 1267712
+    },
+    {
+      "month": "2022-04",
+      "registry": "ARIN",
+      "transfers": 552,
+      "addresses": 11173888
+    },
+    {
+      "month": "2022-04",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 6144
+    },
+    {
+      "month": "2022-04",
+      "registry": "RIPE NCC",
+      "transfers": 383,
+      "addresses": 769792
+    },
+    {
+      "month": "2022-05",
+      "registry": "APNIC",
+      "transfers": 46,
+      "addresses": 581376
+    },
+    {
+      "month": "2022-05",
+      "registry": "ARIN",
+      "transfers": 287,
+      "addresses": 5766400
+    },
+    {
+      "month": "2022-05",
+      "registry": "LACNIC",
+      "transfers": 13,
+      "addresses": 16128
+    },
+    {
+      "month": "2022-05",
+      "registry": "RIPE NCC",
+      "transfers": 460,
+      "addresses": 1321984
+    },
+    {
+      "month": "2022-06",
+      "registry": "APNIC",
+      "transfers": 48,
+      "addresses": 234752
+    },
+    {
+      "month": "2022-06",
+      "registry": "ARIN",
+      "transfers": 188,
+      "addresses": 2796800
+    },
+    {
+      "month": "2022-06",
+      "registry": "LACNIC",
+      "transfers": 9,
+      "addresses": 6912
+    },
+    {
+      "month": "2022-06",
+      "registry": "RIPE NCC",
+      "transfers": 553,
+      "addresses": 7300096
+    },
+    {
+      "month": "2022-07",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 3072
+    },
+    {
+      "month": "2022-07",
+      "registry": "APNIC",
+      "transfers": 53,
+      "addresses": 112384
+    },
+    {
+      "month": "2022-07",
+      "registry": "ARIN",
+      "transfers": 183,
+      "addresses": 4326400
+    },
+    {
+      "month": "2022-07",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 4096
+    },
+    {
+      "month": "2022-07",
+      "registry": "RIPE NCC",
+      "transfers": 387,
+      "addresses": 17331968
+    },
+    {
+      "month": "2022-08",
+      "registry": "APNIC",
+      "transfers": 34,
+      "addresses": 124672
+    },
+    {
+      "month": "2022-08",
+      "registry": "ARIN",
+      "transfers": 395,
+      "addresses": 6494208
+    },
+    {
+      "month": "2022-08",
+      "registry": "LACNIC",
+      "transfers": 6,
+      "addresses": 25088
+    },
+    {
+      "month": "2022-08",
+      "registry": "RIPE NCC",
+      "transfers": 320,
+      "addresses": 1100032
+    },
+    {
+      "month": "2022-09",
+      "registry": "AFRINIC",
+      "transfers": 6,
+      "addresses": 291072
+    },
+    {
+      "month": "2022-09",
+      "registry": "APNIC",
+      "transfers": 31,
+      "addresses": 48384
+    },
+    {
+      "month": "2022-09",
+      "registry": "ARIN",
+      "transfers": 234,
+      "addresses": 23468288
+    },
+    {
+      "month": "2022-09",
+      "registry": "LACNIC",
+      "transfers": 8,
+      "addresses": 12544
+    },
+    {
+      "month": "2022-09",
+      "registry": "RIPE NCC",
+      "transfers": 332,
+      "addresses": 639744
+    },
+    {
+      "month": "2022-10",
+      "registry": "AFRINIC",
+      "transfers": 3,
+      "addresses": 7168
+    },
+    {
+      "month": "2022-10",
+      "registry": "APNIC",
+      "transfers": 40,
+      "addresses": 93696
+    },
+    {
+      "month": "2022-10",
+      "registry": "ARIN",
+      "transfers": 136,
+      "addresses": 2075392
+    },
+    {
+      "month": "2022-10",
+      "registry": "LACNIC",
+      "transfers": 5,
+      "addresses": 6400
+    },
+    {
+      "month": "2022-10",
+      "registry": "RIPE NCC",
+      "transfers": 464,
+      "addresses": 1508660
+    },
+    {
+      "month": "2022-11",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2022-11",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 59392
+    },
+    {
+      "month": "2022-11",
+      "registry": "ARIN",
+      "transfers": 215,
+      "addresses": 3212544
+    },
+    {
+      "month": "2022-11",
+      "registry": "LACNIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2022-11",
+      "registry": "RIPE NCC",
+      "transfers": 592,
+      "addresses": 4271168
+    },
+    {
+      "month": "2022-12",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 24832
+    },
+    {
+      "month": "2022-12",
+      "registry": "APNIC",
+      "transfers": 44,
+      "addresses": 372736
+    },
+    {
+      "month": "2022-12",
+      "registry": "ARIN",
+      "transfers": 261,
+      "addresses": 5369856
+    },
+    {
+      "month": "2022-12",
+      "registry": "LACNIC",
+      "transfers": 49,
+      "addresses": 20480
+    },
+    {
+      "month": "2022-12",
+      "registry": "RIPE NCC",
+      "transfers": 768,
+      "addresses": 2027520
+    },
+    {
+      "month": "2023-01",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 24576
+    },
+    {
+      "month": "2023-01",
+      "registry": "APNIC",
+      "transfers": 43,
+      "addresses": 253696
+    },
+    {
+      "month": "2023-01",
+      "registry": "ARIN",
+      "transfers": 321,
+      "addresses": 3208960
+    },
+    {
+      "month": "2023-01",
+      "registry": "LACNIC",
+      "transfers": 8,
+      "addresses": 11776
+    },
+    {
+      "month": "2023-01",
+      "registry": "RIPE NCC",
+      "transfers": 312,
+      "addresses": 1075712
+    },
+    {
+      "month": "2023-02",
+      "registry": "APNIC",
+      "transfers": 38,
+      "addresses": 461312
+    },
+    {
+      "month": "2023-02",
+      "registry": "ARIN",
+      "transfers": 447,
+      "addresses": 1892096
+    },
+    {
+      "month": "2023-02",
+      "registry": "LACNIC",
+      "transfers": 14,
+      "addresses": 29696
+    },
+    {
+      "month": "2023-02",
+      "registry": "RIPE NCC",
+      "transfers": 325,
+      "addresses": 1118976
+    },
+    {
+      "month": "2023-03",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 75264
+    },
+    {
+      "month": "2023-03",
+      "registry": "APNIC",
+      "transfers": 40,
+      "addresses": 401152
+    },
+    {
+      "month": "2023-03",
+      "registry": "ARIN",
+      "transfers": 224,
+      "addresses": 4382976
+    },
+    {
+      "month": "2023-03",
+      "registry": "LACNIC",
+      "transfers": 16,
+      "addresses": 34304
+    },
+    {
+      "month": "2023-03",
+      "registry": "RIPE NCC",
+      "transfers": 648,
+      "addresses": 1144576
+    },
+    {
+      "month": "2023-04",
+      "registry": "APNIC",
+      "transfers": 23,
+      "addresses": 140032
+    },
+    {
+      "month": "2023-04",
+      "registry": "ARIN",
+      "transfers": 697,
+      "addresses": 2443008
+    },
+    {
+      "month": "2023-04",
+      "registry": "LACNIC",
+      "transfers": 4,
+      "addresses": 2816
+    },
+    {
+      "month": "2023-04",
+      "registry": "RIPE NCC",
+      "transfers": 538,
+      "addresses": 2627584
+    },
+    {
+      "month": "2023-05",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 6144
+    },
+    {
+      "month": "2023-05",
+      "registry": "APNIC",
+      "transfers": 65,
+      "addresses": 398592
+    },
+    {
+      "month": "2023-05",
+      "registry": "ARIN",
+      "transfers": 218,
+      "addresses": 2707968
+    },
+    {
+      "month": "2023-05",
+      "registry": "LACNIC",
+      "transfers": 8,
+      "addresses": 23808
+    },
+    {
+      "month": "2023-05",
+      "registry": "RIPE NCC",
+      "transfers": 390,
+      "addresses": 746496
+    },
+    {
+      "month": "2023-06",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 8192
+    },
+    {
+      "month": "2023-06",
+      "registry": "APNIC",
+      "transfers": 46,
+      "addresses": 196096
+    },
+    {
+      "month": "2023-06",
+      "registry": "ARIN",
+      "transfers": 242,
+      "addresses": 6201344
+    },
+    {
+      "month": "2023-06",
+      "registry": "LACNIC",
+      "transfers": 15,
+      "addresses": 12544
+    },
+    {
+      "month": "2023-06",
+      "registry": "RIPE NCC",
+      "transfers": 388,
+      "addresses": 1769728
+    },
+    {
+      "month": "2023-07",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "month": "2023-07",
+      "registry": "APNIC",
+      "transfers": 85,
+      "addresses": 148224
+    },
+    {
+      "month": "2023-07",
+      "registry": "ARIN",
+      "transfers": 209,
+      "addresses": 5582336
+    },
+    {
+      "month": "2023-07",
+      "registry": "LACNIC",
+      "transfers": 10,
+      "addresses": 13056
+    },
+    {
+      "month": "2023-07",
+      "registry": "RIPE NCC",
+      "transfers": 332,
+      "addresses": 1874944
+    },
+    {
+      "month": "2023-08",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 3072
+    },
+    {
+      "month": "2023-08",
+      "registry": "APNIC",
+      "transfers": 52,
+      "addresses": 99584
+    },
+    {
+      "month": "2023-08",
+      "registry": "ARIN",
+      "transfers": 199,
+      "addresses": 2243840
+    },
+    {
+      "month": "2023-08",
+      "registry": "LACNIC",
+      "transfers": 18,
+      "addresses": 22784
+    },
+    {
+      "month": "2023-08",
+      "registry": "RIPE NCC",
+      "transfers": 400,
+      "addresses": 1367552
+    },
+    {
+      "month": "2023-09",
+      "registry": "APNIC",
+      "transfers": 25,
+      "addresses": 162304
+    },
+    {
+      "month": "2023-09",
+      "registry": "ARIN",
+      "transfers": 290,
+      "addresses": 5562368
+    },
+    {
+      "month": "2023-09",
+      "registry": "LACNIC",
+      "transfers": 15,
+      "addresses": 12288
+    },
+    {
+      "month": "2023-09",
+      "registry": "RIPE NCC",
+      "transfers": 369,
+      "addresses": 1675680
+    },
+    {
+      "month": "2023-10",
+      "registry": "APNIC",
+      "transfers": 53,
+      "addresses": 465152
+    },
+    {
+      "month": "2023-10",
+      "registry": "ARIN",
+      "transfers": 279,
+      "addresses": 2142464
+    },
+    {
+      "month": "2023-10",
+      "registry": "LACNIC",
+      "transfers": 14,
+      "addresses": 12544
+    },
+    {
+      "month": "2023-10",
+      "registry": "RIPE NCC",
+      "transfers": 685,
+      "addresses": 4385792
+    },
+    {
+      "month": "2023-11",
+      "registry": "APNIC",
+      "transfers": 57,
+      "addresses": 212480
+    },
+    {
+      "month": "2023-11",
+      "registry": "ARIN",
+      "transfers": 238,
+      "addresses": 3745280
+    },
+    {
+      "month": "2023-11",
+      "registry": "LACNIC",
+      "transfers": 13,
+      "addresses": 14592
+    },
+    {
+      "month": "2023-11",
+      "registry": "RIPE NCC",
+      "transfers": 666,
+      "addresses": 1694848
+    },
+    {
+      "month": "2023-12",
+      "registry": "APNIC",
+      "transfers": 35,
+      "addresses": 185600
+    },
+    {
+      "month": "2023-12",
+      "registry": "ARIN",
+      "transfers": 215,
+      "addresses": 2654720
+    },
+    {
+      "month": "2023-12",
+      "registry": "LACNIC",
+      "transfers": 20,
+      "addresses": 16640
+    },
+    {
+      "month": "2023-12",
+      "registry": "RIPE NCC",
+      "transfers": 747,
+      "addresses": 3033216
+    },
+    {
+      "month": "2024-01",
+      "registry": "APNIC",
+      "transfers": 47,
+      "addresses": 166912
+    },
+    {
+      "month": "2024-01",
+      "registry": "ARIN",
+      "transfers": 240,
+      "addresses": 3694080
+    },
+    {
+      "month": "2024-01",
+      "registry": "LACNIC",
+      "transfers": 19,
+      "addresses": 15360
+    },
+    {
+      "month": "2024-01",
+      "registry": "RIPE NCC",
+      "transfers": 374,
+      "addresses": 949248
+    },
+    {
+      "month": "2024-02",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 3072
+    },
+    {
+      "month": "2024-02",
+      "registry": "APNIC",
+      "transfers": 44,
+      "addresses": 95232
+    },
+    {
+      "month": "2024-02",
+      "registry": "ARIN",
+      "transfers": 362,
+      "addresses": 17139712
+    },
+    {
+      "month": "2024-02",
+      "registry": "LACNIC",
+      "transfers": 15,
+      "addresses": 23040
+    },
+    {
+      "month": "2024-02",
+      "registry": "RIPE NCC",
+      "transfers": 702,
+      "addresses": 2320000
+    },
+    {
+      "month": "2024-03",
+      "registry": "APNIC",
+      "transfers": 48,
+      "addresses": 392960
+    },
+    {
+      "month": "2024-03",
+      "registry": "ARIN",
+      "transfers": 464,
+      "addresses": 9458176
+    },
+    {
+      "month": "2024-03",
+      "registry": "LACNIC",
+      "transfers": 10,
+      "addresses": 16128
+    },
+    {
+      "month": "2024-03",
+      "registry": "RIPE NCC",
+      "transfers": 709,
+      "addresses": 2011904
+    },
+    {
+      "month": "2024-04",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 28672
+    },
+    {
+      "month": "2024-04",
+      "registry": "APNIC",
+      "transfers": 46,
+      "addresses": 195072
+    },
+    {
+      "month": "2024-04",
+      "registry": "ARIN",
+      "transfers": 207,
+      "addresses": 2689536
+    },
+    {
+      "month": "2024-04",
+      "registry": "LACNIC",
+      "transfers": 13,
+      "addresses": 23296
+    },
+    {
+      "month": "2024-04",
+      "registry": "RIPE NCC",
+      "transfers": 562,
+      "addresses": 1738752
+    },
+    {
+      "month": "2024-05",
+      "registry": "APNIC",
+      "transfers": 60,
+      "addresses": 412672
+    },
+    {
+      "month": "2024-05",
+      "registry": "ARIN",
+      "transfers": 338,
+      "addresses": 2072832
+    },
+    {
+      "month": "2024-05",
+      "registry": "LACNIC",
+      "transfers": 12,
+      "addresses": 16128
+    },
+    {
+      "month": "2024-05",
+      "registry": "RIPE NCC",
+      "transfers": 463,
+      "addresses": 2834432
+    },
+    {
+      "month": "2024-06",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 65536
+    },
+    {
+      "month": "2024-06",
+      "registry": "APNIC",
+      "transfers": 37,
+      "addresses": 135936
+    },
+    {
+      "month": "2024-06",
+      "registry": "ARIN",
+      "transfers": 218,
+      "addresses": 1284608
+    },
+    {
+      "month": "2024-06",
+      "registry": "LACNIC",
+      "transfers": 19,
+      "addresses": 11520
+    },
+    {
+      "month": "2024-06",
+      "registry": "RIPE NCC",
+      "transfers": 472,
+      "addresses": 3920640
+    },
+    {
+      "month": "2024-07",
+      "registry": "APNIC",
+      "transfers": 38,
+      "addresses": 129536
+    },
+    {
+      "month": "2024-07",
+      "registry": "ARIN",
+      "transfers": 224,
+      "addresses": 5750528
+    },
+    {
+      "month": "2024-07",
+      "registry": "LACNIC",
+      "transfers": 22,
+      "addresses": 15360
+    },
+    {
+      "month": "2024-07",
+      "registry": "RIPE NCC",
+      "transfers": 497,
+      "addresses": 998144
+    },
+    {
+      "month": "2024-08",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 10240
+    },
+    {
+      "month": "2024-08",
+      "registry": "APNIC",
+      "transfers": 38,
+      "addresses": 584704
+    },
+    {
+      "month": "2024-08",
+      "registry": "ARIN",
+      "transfers": 275,
+      "addresses": 4770048
+    },
+    {
+      "month": "2024-08",
+      "registry": "LACNIC",
+      "transfers": 21,
+      "addresses": 21760
+    },
+    {
+      "month": "2024-08",
+      "registry": "RIPE NCC",
+      "transfers": 485,
+      "addresses": 2352640
+    },
+    {
+      "month": "2024-09",
+      "registry": "APNIC",
+      "transfers": 31,
+      "addresses": 52224
+    },
+    {
+      "month": "2024-09",
+      "registry": "ARIN",
+      "transfers": 259,
+      "addresses": 1391616
+    },
+    {
+      "month": "2024-09",
+      "registry": "LACNIC",
+      "transfers": 19,
+      "addresses": 20224
+    },
+    {
+      "month": "2024-09",
+      "registry": "RIPE NCC",
+      "transfers": 375,
+      "addresses": 1674496
+    },
+    {
+      "month": "2024-10",
+      "registry": "APNIC",
+      "transfers": 38,
+      "addresses": 703488
+    },
+    {
+      "month": "2024-10",
+      "registry": "ARIN",
+      "transfers": 170,
+      "addresses": 750080
+    },
+    {
+      "month": "2024-10",
+      "registry": "LACNIC",
+      "transfers": 23,
+      "addresses": 41984
+    },
+    {
+      "month": "2024-10",
+      "registry": "RIPE NCC",
+      "transfers": 508,
+      "addresses": 2935296
+    },
+    {
+      "month": "2024-11",
+      "registry": "APNIC",
+      "transfers": 44,
+      "addresses": 266752
+    },
+    {
+      "month": "2024-11",
+      "registry": "ARIN",
+      "transfers": 301,
+      "addresses": 3217664
+    },
+    {
+      "month": "2024-11",
+      "registry": "LACNIC",
+      "transfers": 22,
+      "addresses": 26880
+    },
+    {
+      "month": "2024-11",
+      "registry": "RIPE NCC",
+      "transfers": 441,
+      "addresses": 990336
+    },
+    {
+      "month": "2024-12",
+      "registry": "APNIC",
+      "transfers": 55,
+      "addresses": 284416
+    },
+    {
+      "month": "2024-12",
+      "registry": "ARIN",
+      "transfers": 739,
+      "addresses": 84587264
+    },
+    {
+      "month": "2024-12",
+      "registry": "LACNIC",
+      "transfers": 24,
+      "addresses": 20736
+    },
+    {
+      "month": "2024-12",
+      "registry": "RIPE NCC",
+      "transfers": 908,
+      "addresses": 3533900
+    },
+    {
+      "month": "2025-01",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2025-01",
+      "registry": "APNIC",
+      "transfers": 32,
+      "addresses": 93184
+    },
+    {
+      "month": "2025-01",
+      "registry": "ARIN",
+      "transfers": 543,
+      "addresses": 2664448
+    },
+    {
+      "month": "2025-01",
+      "registry": "LACNIC",
+      "transfers": 24,
+      "addresses": 18176
+    },
+    {
+      "month": "2025-01",
+      "registry": "RIPE NCC",
+      "transfers": 353,
+      "addresses": 2461184
+    },
+    {
+      "month": "2025-02",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 2048
+    },
+    {
+      "month": "2025-02",
+      "registry": "APNIC",
+      "transfers": 33,
+      "addresses": 43776
+    },
+    {
+      "month": "2025-02",
+      "registry": "ARIN",
+      "transfers": 400,
+      "addresses": 9548800
+    },
+    {
+      "month": "2025-02",
+      "registry": "LACNIC",
+      "transfers": 13,
+      "addresses": 9472
+    },
+    {
+      "month": "2025-02",
+      "registry": "RIPE NCC",
+      "transfers": 313,
+      "addresses": 593664
+    },
+    {
+      "month": "2025-03",
+      "registry": "APNIC",
+      "transfers": 42,
+      "addresses": 190208
+    },
+    {
+      "month": "2025-03",
+      "registry": "ARIN",
+      "transfers": 610,
+      "addresses": 35823616
+    },
+    {
+      "month": "2025-03",
+      "registry": "LACNIC",
+      "transfers": 29,
+      "addresses": 23296
+    },
+    {
+      "month": "2025-03",
+      "registry": "RIPE NCC",
+      "transfers": 367,
+      "addresses": 1302016
+    },
+    {
+      "month": "2025-04",
+      "registry": "APNIC",
+      "transfers": 36,
+      "addresses": 181760
+    },
+    {
+      "month": "2025-04",
+      "registry": "ARIN",
+      "transfers": 316,
+      "addresses": 9409280
+    },
+    {
+      "month": "2025-04",
+      "registry": "LACNIC",
+      "transfers": 22,
+      "addresses": 146944
+    },
+    {
+      "month": "2025-04",
+      "registry": "RIPE NCC",
+      "transfers": 400,
+      "addresses": 3499520
+    },
+    {
+      "month": "2025-05",
+      "registry": "APNIC",
+      "transfers": 58,
+      "addresses": 593152
+    },
+    {
+      "month": "2025-05",
+      "registry": "ARIN",
+      "transfers": 235,
+      "addresses": 4605952
+    },
+    {
+      "month": "2025-05",
+      "registry": "LACNIC",
+      "transfers": 31,
+      "addresses": 76800
+    },
+    {
+      "month": "2025-05",
+      "registry": "RIPE NCC",
+      "transfers": 355,
+      "addresses": 1877504
+    },
+    {
+      "month": "2025-06",
+      "registry": "AFRINIC",
+      "transfers": 5,
+      "addresses": 384512
+    },
+    {
+      "month": "2025-06",
+      "registry": "APNIC",
+      "transfers": 50,
+      "addresses": 175616
+    },
+    {
+      "month": "2025-06",
+      "registry": "ARIN",
+      "transfers": 293,
+      "addresses": 6808832
+    },
+    {
+      "month": "2025-06",
+      "registry": "LACNIC",
+      "transfers": 20,
+      "addresses": 59136
+    },
+    {
+      "month": "2025-06",
+      "registry": "RIPE NCC",
+      "transfers": 375,
+      "addresses": 2556032
+    },
+    {
+      "month": "2025-07",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 16384
+    },
+    {
+      "month": "2025-07",
+      "registry": "APNIC",
+      "transfers": 51,
+      "addresses": 89600
+    },
+    {
+      "month": "2025-07",
+      "registry": "ARIN",
+      "transfers": 155,
+      "addresses": 992256
+    },
+    {
+      "month": "2025-07",
+      "registry": "LACNIC",
+      "transfers": 42,
+      "addresses": 44032
+    },
+    {
+      "month": "2025-07",
+      "registry": "RIPE NCC",
+      "transfers": 527,
+      "addresses": 1364224
+    },
+    {
+      "month": "2025-08",
+      "registry": "APNIC",
+      "transfers": 28,
+      "addresses": 569600
+    },
+    {
+      "month": "2025-08",
+      "registry": "ARIN",
+      "transfers": 111,
+      "addresses": 289280
+    },
+    {
+      "month": "2025-08",
+      "registry": "LACNIC",
+      "transfers": 22,
+      "addresses": 11776
+    },
+    {
+      "month": "2025-08",
+      "registry": "RIPE NCC",
+      "transfers": 444,
+      "addresses": 1469824
+    },
+    {
+      "month": "2025-09",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "month": "2025-09",
+      "registry": "APNIC",
+      "transfers": 32,
+      "addresses": 73728
+    },
+    {
+      "month": "2025-09",
+      "registry": "ARIN",
+      "transfers": 358,
+      "addresses": 30401792
+    },
+    {
+      "month": "2025-09",
+      "registry": "LACNIC",
+      "transfers": 31,
+      "addresses": 53248
+    },
+    {
+      "month": "2025-09",
+      "registry": "RIPE NCC",
+      "transfers": 359,
+      "addresses": 1207840
+    },
+    {
+      "month": "2025-10",
+      "registry": "APNIC",
+      "transfers": 53,
+      "addresses": 311552
+    },
+    {
+      "month": "2025-10",
+      "registry": "ARIN",
+      "transfers": 246,
+      "addresses": 1665280
+    },
+    {
+      "month": "2025-10",
+      "registry": "LACNIC",
+      "transfers": 24,
+      "addresses": 12544
+    },
+    {
+      "month": "2025-10",
+      "registry": "RIPE NCC",
+      "transfers": 462,
+      "addresses": 3296000
+    },
+    {
+      "month": "2025-11",
+      "registry": "APNIC",
+      "transfers": 35,
+      "addresses": 51712
+    },
+    {
+      "month": "2025-11",
+      "registry": "ARIN",
+      "transfers": 151,
+      "addresses": 7505152
+    },
+    {
+      "month": "2025-11",
+      "registry": "LACNIC",
+      "transfers": 29,
+      "addresses": 91392
+    },
+    {
+      "month": "2025-11",
+      "registry": "RIPE NCC",
+      "transfers": 433,
+      "addresses": 1317120
+    },
+    {
+      "month": "2025-12",
+      "registry": "APNIC",
+      "transfers": 68,
+      "addresses": 421888
+    },
+    {
+      "month": "2025-12",
+      "registry": "ARIN",
+      "transfers": 312,
+      "addresses": 11985920
+    },
+    {
+      "month": "2025-12",
+      "registry": "LACNIC",
+      "transfers": 18,
+      "addresses": 43008
+    },
+    {
+      "month": "2025-12",
+      "registry": "RIPE NCC",
+      "transfers": 910,
+      "addresses": 5974272
+    },
+    {
+      "month": "2026-01",
+      "registry": "AFRINIC",
+      "transfers": 2,
+      "addresses": 28672
+    },
+    {
+      "month": "2026-01",
+      "registry": "APNIC",
+      "transfers": 51,
+      "addresses": 357376
+    },
+    {
+      "month": "2026-01",
+      "registry": "ARIN",
+      "transfers": 145,
+      "addresses": 870912
+    },
+    {
+      "month": "2026-01",
+      "registry": "LACNIC",
+      "transfers": 26,
+      "addresses": 26368
+    },
+    {
+      "month": "2026-01",
+      "registry": "RIPE NCC",
+      "transfers": 373,
+      "addresses": 6069248
+    },
+    {
+      "month": "2026-02",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 16384
+    },
+    {
+      "month": "2026-02",
+      "registry": "APNIC",
+      "transfers": 27,
+      "addresses": 1464576
+    },
+    {
+      "month": "2026-02",
+      "registry": "ARIN",
+      "transfers": 255,
+      "addresses": 10065408
+    },
+    {
+      "month": "2026-02",
+      "registry": "LACNIC",
+      "transfers": 15,
+      "addresses": 13312
+    },
+    {
+      "month": "2026-02",
+      "registry": "RIPE NCC",
+      "transfers": 480,
+      "addresses": 1497856
+    },
+    {
+      "month": "2026-03",
+      "registry": "APNIC",
+      "transfers": 41,
+      "addresses": 1097728
+    },
+    {
+      "month": "2026-03",
+      "registry": "ARIN",
+      "transfers": 227,
+      "addresses": 1022208
+    },
+    {
+      "month": "2026-03",
+      "registry": "LACNIC",
+      "transfers": 36,
+      "addresses": 40448
+    },
+    {
+      "month": "2026-03",
+      "registry": "RIPE NCC",
+      "transfers": 525,
+      "addresses": 1800320
+    },
+    {
+      "month": "2026-04",
+      "registry": "APNIC",
+      "transfers": 44,
+      "addresses": 929024
+    },
+    {
+      "month": "2026-04",
+      "registry": "ARIN",
+      "transfers": 195,
+      "addresses": 1736448
+    },
+    {
+      "month": "2026-04",
+      "registry": "LACNIC",
+      "transfers": 26,
+      "addresses": 25344
+    },
+    {
+      "month": "2026-04",
+      "registry": "RIPE NCC",
+      "transfers": 493,
+      "addresses": 2825728
+    },
+    {
+      "month": "2026-05",
+      "registry": "APNIC",
+      "transfers": 45,
+      "addresses": 358400
+    },
+    {
+      "month": "2026-05",
+      "registry": "ARIN",
+      "transfers": 212,
+      "addresses": 3510784
+    },
+    {
+      "month": "2026-05",
+      "registry": "LACNIC",
+      "transfers": 33,
+      "addresses": 24064
+    },
+    {
+      "month": "2026-05",
+      "registry": "RIPE NCC",
+      "transfers": 393,
+      "addresses": 2096128
+    },
+    {
+      "month": "2026-06",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 8192
+    },
+    {
+      "month": "2026-06",
+      "registry": "APNIC",
+      "transfers": 44,
+      "addresses": 1601280
+    },
+    {
+      "month": "2026-06",
+      "registry": "ARIN",
+      "transfers": 289,
+      "addresses": 11076096
+    },
+    {
+      "month": "2026-06",
+      "registry": "LACNIC",
+      "transfers": 24,
+      "addresses": 80384
+    },
+    {
+      "month": "2026-06",
+      "registry": "RIPE NCC",
+      "transfers": 404,
+      "addresses": 1784064
+    },
+    {
+      "month": "2026-07",
+      "registry": "APNIC",
+      "transfers": 29,
+      "addresses": 64768
+    },
+    {
+      "month": "2026-07",
+      "registry": "ARIN",
+      "transfers": 357,
+      "addresses": 3397376
+    },
+    {
+      "month": "2026-07",
+      "registry": "LACNIC",
+      "transfers": 37,
+      "addresses": 34816
+    },
+    {
+      "month": "2026-07",
+      "registry": "RIPE NCC",
+      "transfers": 399,
+      "addresses": 5981056
+    },
+    {
+      "month": "2026-08",
+      "registry": "APNIC",
+      "transfers": 37,
+      "addresses": 129792
+    },
+    {
+      "month": "2026-08",
+      "registry": "ARIN",
+      "transfers": 348,
+      "addresses": 6744320
+    },
+    {
+      "month": "2026-08",
+      "registry": "LACNIC",
+      "transfers": 39,
+      "addresses": 52224
+    },
+    {
+      "month": "2026-08",
+      "registry": "RIPE NCC",
+      "transfers": 392,
+      "addresses": 1265152
+    },
+    {
+      "month": "2026-09",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 3328
+    },
+    {
+      "month": "2026-09",
+      "registry": "APNIC",
+      "transfers": 35,
+      "addresses": 377344
+    },
+    {
+      "month": "2026-09",
+      "registry": "ARIN",
+      "transfers": 209,
+      "addresses": 1699328
+    },
+    {
+      "month": "2026-09",
+      "registry": "LACNIC",
+      "transfers": 38,
+      "addresses": 38912
+    },
+    {
+      "month": "2026-09",
+      "registry": "RIPE NCC",
+      "transfers": 479,
+      "addresses": 2240000
+    },
+    {
+      "month": "2026-10",
+      "registry": "APNIC",
+      "transfers": 22,
+      "addresses": 45568
+    },
+    {
+      "month": "2026-10",
+      "registry": "ARIN",
+      "transfers": 172,
+      "addresses": 2177024
+    },
+    {
+      "month": "2026-10",
+      "registry": "LACNIC",
+      "transfers": 46,
+      "addresses": 74496
+    },
+    {
+      "month": "2026-10",
+      "registry": "RIPE NCC",
+      "transfers": 764,
+      "addresses": 1810944
+    },
+    {
+      "month": "2026-11",
+      "registry": "AFRINIC",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "month": "2026-11",
+      "registry": "APNIC",
+      "transfers": 31,
+      "addresses": 243200
+    },
+    {
+      "month": "2026-11",
+      "registry": "ARIN",
+      "transfers": 156,
+      "addresses": 980736
+    },
+    {
+      "month": "2026-11",
+      "registry": "LACNIC",
+      "transfers": 37,
+      "addresses": 28928
+    },
+    {
+      "month": "2026-11",
+      "registry": "RIPE NCC",
+      "transfers": 492,
+      "addresses": 1756160
+    },
+    {
+      "month": "2026-12",
+      "registry": "APNIC",
+      "transfers": 2,
+      "addresses": 1024
+    },
+    {
+      "month": "2026-12",
+      "registry": "RIPE NCC",
+      "transfers": 21,
+      "addresses": 29440
+    }
+  ],
+  "flows": [
+    {
+      "year": 2012,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 4,
+      "addresses": 1792
+    },
+    {
+      "year": 2013,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 16,
+      "addresses": 542720
+    },
+    {
+      "year": 2014,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 37,
+      "addresses": 1101824
+    },
+    {
+      "year": 2015,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 36,
+      "addresses": 3781120
+    },
+    {
+      "year": 2015,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 11,
+      "addresses": 2167808
+    },
+    {
+      "year": 2015,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 3,
+      "addresses": 10240
+    },
+    {
+      "year": 2016,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 42,
+      "addresses": 3383040
+    },
+    {
+      "year": 2016,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 100,
+      "addresses": 1369344
+    },
+    {
+      "year": 2016,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 10,
+      "addresses": 279040
+    },
+    {
+      "year": 2016,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 14,
+      "addresses": 121344
+    },
+    {
+      "year": 2016,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 3,
+      "addresses": 114688
+    },
+    {
+      "year": 2016,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 12,
+      "addresses": 26624
+    },
+    {
+      "year": 2017,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 82,
+      "addresses": 1572608
+    },
+    {
+      "year": 2017,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 56,
+      "addresses": 1321472
+    },
+    {
+      "year": 2017,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 13,
+      "addresses": 607744
+    },
+    {
+      "year": 2017,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 18,
+      "addresses": 124160
+    },
+    {
+      "year": 2017,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 10,
+      "addresses": 73728
+    },
+    {
+      "year": 2017,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 3,
+      "addresses": 6400
+    },
+    {
+      "year": 2018,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 65,
+      "addresses": 6556672
+    },
+    {
+      "year": 2018,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 90,
+      "addresses": 1302272
+    },
+    {
+      "year": 2018,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 14,
+      "addresses": 883712
+    },
+    {
+      "year": 2018,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 14,
+      "addresses": 686080
+    },
+    {
+      "year": 2018,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 20,
+      "addresses": 27648
+    },
+    {
+      "year": 2018,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 7,
+      "addresses": 5888
+    },
+    {
+      "year": 2019,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 46,
+      "addresses": 1491712
+    },
+    {
+      "year": 2019,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 81,
+      "addresses": 1250304
+    },
+    {
+      "year": 2019,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 44,
+      "addresses": 477440
+    },
+    {
+      "year": 2019,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 58,
+      "addresses": 274176
+    },
+    {
+      "year": 2019,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 26,
+      "addresses": 79104
+    },
+    {
+      "year": 2019,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 17,
+      "addresses": 18432
+    },
+    {
+      "year": 2020,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 30,
+      "addresses": 906496
+    },
+    {
+      "year": 2020,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 94,
+      "addresses": 840960
+    },
+    {
+      "year": 2020,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 18,
+      "addresses": 178944
+    },
+    {
+      "year": 2020,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 73,
+      "addresses": 170752
+    },
+    {
+      "year": 2020,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 37,
+      "addresses": 151552
+    },
+    {
+      "year": 2020,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 21,
+      "addresses": 52224
+    },
+    {
+      "year": 2020,
+      "from": "LACNIC",
+      "to": "RIPE NCC",
+      "transfers": 8,
+      "addresses": 19968
+    },
+    {
+      "year": 2020,
+      "from": "LACNIC",
+      "to": "ARIN",
+      "transfers": 6,
+      "addresses": 13824
+    },
+    {
+      "year": 2020,
+      "from": "RIPE NCC",
+      "to": "LACNIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "year": 2020,
+      "from": "ARIN",
+      "to": "LACNIC",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "year": 2021,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 165,
+      "addresses": 1870848
+    },
+    {
+      "year": 2021,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 43,
+      "addresses": 369920
+    },
+    {
+      "year": 2021,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 161,
+      "addresses": 248064
+    },
+    {
+      "year": 2021,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 29,
+      "addresses": 230656
+    },
+    {
+      "year": 2021,
+      "from": "LACNIC",
+      "to": "RIPE NCC",
+      "transfers": 15,
+      "addresses": 207104
+    },
+    {
+      "year": 2021,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 95,
+      "addresses": 153088
+    },
+    {
+      "year": 2021,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 55,
+      "addresses": 64000
+    },
+    {
+      "year": 2021,
+      "from": "LACNIC",
+      "to": "ARIN",
+      "transfers": 10,
+      "addresses": 25344
+    },
+    {
+      "year": 2021,
+      "from": "ARIN",
+      "to": "LACNIC",
+      "transfers": 9,
+      "addresses": 23296
+    },
+    {
+      "year": 2021,
+      "from": "LACNIC",
+      "to": "APNIC",
+      "transfers": 1,
+      "addresses": 16384
+    },
+    {
+      "year": 2021,
+      "from": "RIPE NCC",
+      "to": "LACNIC",
+      "transfers": 4,
+      "addresses": 4352
+    },
+    {
+      "year": 2022,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 125,
+      "addresses": 6434048
+    },
+    {
+      "year": 2022,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 104,
+      "addresses": 2183680
+    },
+    {
+      "year": 2022,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 41,
+      "addresses": 900608
+    },
+    {
+      "year": 2022,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 37,
+      "addresses": 371968
+    },
+    {
+      "year": 2022,
+      "from": "LACNIC",
+      "to": "RIPE NCC",
+      "transfers": 14,
+      "addresses": 370432
+    },
+    {
+      "year": 2022,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 85,
+      "addresses": 210944
+    },
+    {
+      "year": 2022,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 13,
+      "addresses": 194048
+    },
+    {
+      "year": 2022,
+      "from": "LACNIC",
+      "to": "ARIN",
+      "transfers": 6,
+      "addresses": 14336
+    },
+    {
+      "year": 2022,
+      "from": "ARIN",
+      "to": "LACNIC",
+      "transfers": 12,
+      "addresses": 5632
+    },
+    {
+      "year": 2022,
+      "from": "RIPE NCC",
+      "to": "LACNIC",
+      "transfers": 5,
+      "addresses": 2048
+    },
+    {
+      "year": 2023,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 213,
+      "addresses": 7736320
+    },
+    {
+      "year": 2023,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 51,
+      "addresses": 2007296
+    },
+    {
+      "year": 2023,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 111,
+      "addresses": 679168
+    },
+    {
+      "year": 2023,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 23,
+      "addresses": 288256
+    },
+    {
+      "year": 2023,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 41,
+      "addresses": 152832
+    },
+    {
+      "year": 2023,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 12,
+      "addresses": 53504
+    },
+    {
+      "year": 2023,
+      "from": "LACNIC",
+      "to": "APNIC",
+      "transfers": 4,
+      "addresses": 38912
+    },
+    {
+      "year": 2023,
+      "from": "LACNIC",
+      "to": "RIPE NCC",
+      "transfers": 16,
+      "addresses": 35328
+    },
+    {
+      "year": 2023,
+      "from": "LACNIC",
+      "to": "ARIN",
+      "transfers": 9,
+      "addresses": 14336
+    },
+    {
+      "year": 2023,
+      "from": "ARIN",
+      "to": "LACNIC",
+      "transfers": 10,
+      "addresses": 7680
+    },
+    {
+      "year": 2023,
+      "from": "APNIC",
+      "to": "LACNIC",
+      "transfers": 10,
+      "addresses": 7424
+    },
+    {
+      "year": 2023,
+      "from": "RIPE NCC",
+      "to": "LACNIC",
+      "transfers": 3,
+      "addresses": 3072
+    },
+    {
+      "year": 2024,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 184,
+      "addresses": 7871232
+    },
+    {
+      "year": 2024,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 138,
+      "addresses": 4171008
+    },
+    {
+      "year": 2024,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 256,
+      "addresses": 1364992
+    },
+    {
+      "year": 2024,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 85,
+      "addresses": 424192
+    },
+    {
+      "year": 2024,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 21,
+      "addresses": 193024
+    },
+    {
+      "year": 2024,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 12,
+      "addresses": 70144
+    },
+    {
+      "year": 2024,
+      "from": "LACNIC",
+      "to": "ARIN",
+      "transfers": 3,
+      "addresses": 16384
+    },
+    {
+      "year": 2024,
+      "from": "APNIC",
+      "to": "LACNIC",
+      "transfers": 14,
+      "addresses": 14336
+    },
+    {
+      "year": 2024,
+      "from": "LACNIC",
+      "to": "RIPE NCC",
+      "transfers": 2,
+      "addresses": 8192
+    },
+    {
+      "year": 2024,
+      "from": "RIPE NCC",
+      "to": "LACNIC",
+      "transfers": 7,
+      "addresses": 5632
+    },
+    {
+      "year": 2024,
+      "from": "ARIN",
+      "to": "LACNIC",
+      "transfers": 4,
+      "addresses": 4352
+    },
+    {
+      "year": 2024,
+      "from": "LACNIC",
+      "to": "APNIC",
+      "transfers": 1,
+      "addresses": 1024
+    },
+    {
+      "year": 2025,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 374,
+      "addresses": 10134528
+    },
+    {
+      "year": 2025,
+      "from": "LACNIC",
+      "to": "ARIN",
+      "transfers": 439,
+      "addresses": 7117824
+    },
+    {
+      "year": 2025,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 70,
+      "addresses": 1113856
+    },
+    {
+      "year": 2025,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 34,
+      "addresses": 867328
+    },
+    {
+      "year": 2025,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 211,
+      "addresses": 648448
+    },
+    {
+      "year": 2025,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 18,
+      "addresses": 316160
+    },
+    {
+      "year": 2025,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 176,
+      "addresses": 267520
+    },
+    {
+      "year": 2025,
+      "from": "ARIN",
+      "to": "LACNIC",
+      "transfers": 7,
+      "addresses": 149504
+    },
+    {
+      "year": 2025,
+      "from": "LACNIC",
+      "to": "RIPE NCC",
+      "transfers": 8,
+      "addresses": 37632
+    },
+    {
+      "year": 2025,
+      "from": "RIPE NCC",
+      "to": "LACNIC",
+      "transfers": 8,
+      "addresses": 5376
+    },
+    {
+      "year": 2025,
+      "from": "APNIC",
+      "to": "LACNIC",
+      "transfers": 1,
+      "addresses": 256
+    },
+    {
+      "year": 2026,
+      "from": "ARIN",
+      "to": "RIPE NCC",
+      "transfers": 778,
+      "addresses": 6549248
+    },
+    {
+      "year": 2026,
+      "from": "ARIN",
+      "to": "APNIC",
+      "transfers": 72,
+      "addresses": 2613760
+    },
+    {
+      "year": 2026,
+      "from": "RIPE NCC",
+      "to": "ARIN",
+      "transfers": 39,
+      "addresses": 1342208
+    },
+    {
+      "year": 2026,
+      "from": "LACNIC",
+      "to": "RIPE NCC",
+      "transfers": 23,
+      "addresses": 1075200
+    },
+    {
+      "year": 2026,
+      "from": "RIPE NCC",
+      "to": "APNIC",
+      "transfers": 26,
+      "addresses": 614912
+    },
+    {
+      "year": 2026,
+      "from": "LACNIC",
+      "to": "APNIC",
+      "transfers": 3,
+      "addresses": 327680
+    },
+    {
+      "year": 2026,
+      "from": "APNIC",
+      "to": "RIPE NCC",
+      "transfers": 50,
+      "addresses": 188160
+    },
+    {
+      "year": 2026,
+      "from": "LACNIC",
+      "to": "ARIN",
+      "transfers": 3,
+      "addresses": 131328
+    },
+    {
+      "year": 2026,
+      "from": "APNIC",
+      "to": "ARIN",
+      "transfers": 14,
+      "addresses": 106496
+    },
+    {
+      "year": 2026,
+      "from": "ARIN",
+      "to": "LACNIC",
+      "transfers": 7,
+      "addresses": 76800
+    },
+    {
+      "year": 2026,
+      "from": "RIPE NCC",
+      "to": "LACNIC",
+      "transfers": 29,
+      "addresses": 22784
+    },
+    {
+      "year": 2026,
+      "from": "APNIC",
+      "to": "LACNIC",
+      "transfers": 1,
+      "addresses": 512
+    }
+  ],
+  "sizeBands": [
+    {
+      "id": "24",
+      "label": "/24 and smaller"
+    },
+    {
+      "id": "23-22",
+      "label": "/23–/22"
+    },
+    {
+      "id": "21-20",
+      "label": "/21–/20"
+    },
+    {
+      "id": "19-17",
+      "label": "/19–/17"
+    },
+    {
+      "id": "16up",
+      "label": "/16 and larger"
+    }
+  ],
+  "transferTypes": [
+    {
+      "id": "RESOURCE_TRANSFER",
+      "label": "Market transfer"
+    },
+    {
+      "id": "MERGER_ACQUISITION",
+      "label": "Merger or acquisition"
+    },
+    {
+      "id": "NOT_DISTINGUISHED",
+      "label": "Not distinguished by the registry"
+    }
+  ],
+  "yearlySizes": [
+    {
+      "24": {
+        "transfers": 8,
+        "addresses": 2048
+      },
+      "year": 2009,
+      "23-22": {
+        "transfers": 8,
+        "addresses": 5120
+      },
+      "21-20": {
+        "transfers": 4,
+        "addresses": 10240
+      },
+      "19-17": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "16up": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "24": {
+        "transfers": 1,
+        "addresses": 256
+      },
+      "year": 2010,
+      "23-22": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "21-20": {
+        "transfers": 3,
+        "addresses": 10240
+      },
+      "19-17": {
+        "transfers": 1,
+        "addresses": 32768
+      },
+      "16up": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "24": {
+        "transfers": 29,
+        "addresses": 7424
+      },
+      "year": 2011,
+      "23-22": {
+        "transfers": 13,
+        "addresses": 9984
+      },
+      "21-20": {
+        "transfers": 17,
+        "addresses": 52736
+      },
+      "19-17": {
+        "transfers": 14,
+        "addresses": 197120
+      },
+      "16up": {
+        "transfers": 21,
+        "addresses": 3471360
+      }
+    },
+    {
+      "24": {
+        "transfers": 18,
+        "addresses": 4608
+      },
+      "year": 2012,
+      "23-22": {
+        "transfers": 23,
+        "addresses": 19968
+      },
+      "21-20": {
+        "transfers": 19,
+        "addresses": 55808
+      },
+      "19-17": {
+        "transfers": 29,
+        "addresses": 391168
+      },
+      "16up": {
+        "transfers": 33,
+        "addresses": 6212352
+      }
+    },
+    {
+      "24": {
+        "transfers": 9,
+        "addresses": 2304
+      },
+      "year": 2013,
+      "23-22": {
+        "transfers": 63,
+        "addresses": 60928
+      },
+      "21-20": {
+        "transfers": 96,
+        "addresses": 312832
+      },
+      "19-17": {
+        "transfers": 80,
+        "addresses": 1277952
+      },
+      "16up": {
+        "transfers": 38,
+        "addresses": 7814400
+      }
+    },
+    {
+      "24": {
+        "transfers": 64,
+        "addresses": 16384
+      },
+      "year": 2014,
+      "23-22": {
+        "transfers": 333,
+        "addresses": 318720
+      },
+      "21-20": {
+        "transfers": 424,
+        "addresses": 1242880
+      },
+      "19-17": {
+        "transfers": 234,
+        "addresses": 3315712
+      },
+      "16up": {
+        "transfers": 102,
+        "addresses": 13854976
+      }
+    },
+    {
+      "24": {
+        "transfers": 906,
+        "addresses": 231936
+      },
+      "year": 2015,
+      "23-22": {
+        "transfers": 1393,
+        "addresses": 1142016
+      },
+      "21-20": {
+        "transfers": 714,
+        "addresses": 1960448
+      },
+      "19-17": {
+        "transfers": 321,
+        "addresses": 4374784
+      },
+      "16up": {
+        "transfers": 194,
+        "addresses": 54232320
+      }
+    },
+    {
+      "24": {
+        "transfers": 1117,
+        "addresses": 285952
+      },
+      "year": 2016,
+      "23-22": {
+        "transfers": 1584,
+        "addresses": 1383168
+      },
+      "21-20": {
+        "transfers": 1001,
+        "addresses": 2908416
+      },
+      "19-17": {
+        "transfers": 642,
+        "addresses": 8976640
+      },
+      "16up": {
+        "transfers": 378,
+        "addresses": 121224704
+      }
+    },
+    {
+      "24": {
+        "transfers": 1530,
+        "addresses": 390784
+      },
+      "year": 2017,
+      "23-22": {
+        "transfers": 2279,
+        "addresses": 2003456
+      },
+      "21-20": {
+        "transfers": 1193,
+        "addresses": 3483136
+      },
+      "19-17": {
+        "transfers": 778,
+        "addresses": 11579392
+      },
+      "16up": {
+        "transfers": 515,
+        "addresses": 108654592
+      }
+    },
+    {
+      "24": {
+        "transfers": 1794,
+        "addresses": 459008
+      },
+      "year": 2018,
+      "23-22": {
+        "transfers": 2678,
+        "addresses": 2356224
+      },
+      "21-20": {
+        "transfers": 1731,
+        "addresses": 5396736
+      },
+      "19-17": {
+        "transfers": 1614,
+        "addresses": 24698624
+      },
+      "16up": {
+        "transfers": 986,
+        "addresses": 257496832
+      }
+    },
+    {
+      "24": {
+        "transfers": 1538,
+        "addresses": 393534
+      },
+      "year": 2019,
+      "23-22": {
+        "transfers": 3171,
+        "addresses": 2820608
+      },
+      "21-20": {
+        "transfers": 1393,
+        "addresses": 4094466
+      },
+      "19-17": {
+        "transfers": 957,
+        "addresses": 13329152
+      },
+      "16up": {
+        "transfers": 500,
+        "addresses": 62887936
+      }
+    },
+    {
+      "24": {
+        "transfers": 1856,
+        "addresses": 475008
+      },
+      "year": 2020,
+      "23-22": {
+        "transfers": 3655,
+        "addresses": 3299584
+      },
+      "21-20": {
+        "transfers": 1449,
+        "addresses": 4088576
+      },
+      "19-17": {
+        "transfers": 786,
+        "addresses": 11018240
+      },
+      "16up": {
+        "transfers": 413,
+        "addresses": 70584320
+      }
+    },
+    {
+      "24": {
+        "transfers": 3343,
+        "addresses": 854688
+      },
+      "year": 2021,
+      "23-22": {
+        "transfers": 4634,
+        "addresses": 4132992
+      },
+      "21-20": {
+        "transfers": 1632,
+        "addresses": 4768000
+      },
+      "19-17": {
+        "transfers": 933,
+        "addresses": 12763904
+      },
+      "16up": {
+        "transfers": 453,
+        "addresses": 77046272
+      }
+    },
+    {
+      "24": {
+        "transfers": 2401,
+        "addresses": 614132
+      },
+      "year": 2022,
+      "23-22": {
+        "transfers": 3628,
+        "addresses": 3172608
+      },
+      "21-20": {
+        "transfers": 1440,
+        "addresses": 4065536
+      },
+      "19-17": {
+        "transfers": 834,
+        "addresses": 12382464
+      },
+      "16up": {
+        "transfers": 653,
+        "addresses": 96138752
+      }
+    },
+    {
+      "24": {
+        "transfers": 3222,
+        "addresses": 824224
+      },
+      "year": 2023,
+      "23-22": {
+        "transfers": 4222,
+        "addresses": 3616768
+      },
+      "21-20": {
+        "transfers": 1254,
+        "addresses": 3592448
+      },
+      "19-17": {
+        "transfers": 833,
+        "addresses": 12432896
+      },
+      "16up": {
+        "transfers": 573,
+        "addresses": 48264704
+      }
+    },
+    {
+      "24": {
+        "transfers": 3567,
+        "addresses": 912716
+      },
+      "year": 2024,
+      "23-22": {
+        "transfers": 4083,
+        "addresses": 3535872
+      },
+      "21-20": {
+        "transfers": 1577,
+        "addresses": 4755456
+      },
+      "19-17": {
+        "transfers": 1000,
+        "addresses": 15032320
+      },
+      "16up": {
+        "transfers": 816,
+        "addresses": 142609408
+      }
+    },
+    {
+      "24": {
+        "transfers": 2905,
+        "addresses": 742944
+      },
+      "year": 2025,
+      "23-22": {
+        "transfers": 3614,
+        "addresses": 3031552
+      },
+      "21-20": {
+        "transfers": 1573,
+        "addresses": 4789760
+      },
+      "19-17": {
+        "transfers": 1010,
+        "addresses": 14499328
+      },
+      "16up": {
+        "transfers": 758,
+        "addresses": 129346816
+      }
+    },
+    {
+      "24": {
+        "transfers": 2804,
+        "addresses": 717696
+      },
+      "year": 2026,
+      "23-22": {
+        "transfers": 3026,
+        "addresses": 2496640
+      },
+      "21-20": {
+        "transfers": 1385,
+        "addresses": 4129792
+      },
+      "19-17": {
+        "transfers": 938,
+        "addresses": 13043968
+      },
+      "16up": {
+        "transfers": 398,
+        "addresses": 59214848
+      }
+    }
+  ],
+  "registrySizes": [
+    {
+      "24": {
+        "transfers": 10,
+        "addresses": 2560
+      },
+      "registry": "AFRINIC",
+      "23-22": {
+        "transfers": 26,
+        "addresses": 24064
+      },
+      "21-20": {
+        "transfers": 32,
+        "addresses": 99328
+      },
+      "19-17": {
+        "transfers": 37,
+        "addresses": 537344
+      },
+      "16up": {
+        "transfers": 19,
+        "addresses": 5839104
+      }
+    },
+    {
+      "24": {
+        "transfers": 516,
+        "addresses": 132096
+      },
+      "registry": "APNIC",
+      "23-22": {
+        "transfers": 3070,
+        "addresses": 2810368
+      },
+      "21-20": {
+        "transfers": 1436,
+        "addresses": 3582208
+      },
+      "19-17": {
+        "transfers": 680,
+        "addresses": 10357504
+      },
+      "16up": {
+        "transfers": 395,
+        "addresses": 72091648
+      }
+    },
+    {
+      "24": {
+        "transfers": 10973,
+        "addresses": 2809088
+      },
+      "registry": "ARIN",
+      "23-22": {
+        "transfers": 8345,
+        "addresses": 6638848
+      },
+      "21-20": {
+        "transfers": 6277,
+        "addresses": 19971072
+      },
+      "19-17": {
+        "transfers": 5261,
+        "addresses": 79910656
+      },
+      "16up": {
+        "transfers": 5141,
+        "addresses": 1012587264
+      }
+    },
+    {
+      "24": {
+        "transfers": 419,
+        "addresses": 107264
+      },
+      "registry": "LACNIC",
+      "23-22": {
+        "transfers": 713,
+        "addresses": 622592
+      },
+      "21-20": {
+        "transfers": 200,
+        "addresses": 636928
+      },
+      "19-17": {
+        "transfers": 62,
+        "addresses": 720896
+      },
+      "16up": {
+        "transfers": 4,
+        "addresses": 262144
+      }
+    },
+    {
+      "24": {
+        "transfers": 15194,
+        "addresses": 3884638
+      },
+      "registry": "RIPE NCC",
+      "23-22": {
+        "transfers": 26253,
+        "addresses": 23310336
+      },
+      "21-20": {
+        "transfers": 8960,
+        "addresses": 25427970
+      },
+      "19-17": {
+        "transfers": 4964,
+        "addresses": 67820032
+      },
+      "16up": {
+        "transfers": 1272,
+        "addresses": 168274432
+      }
+    }
+  ],
+  "latestTwelveMonths": {
+    "months": 12,
+    "from": "2025-12",
+    "to": "2026-11",
+    "sizes": {
+      "24": {
+        "transfers": 3222,
+        "addresses": 824704
+      },
+      "23-22": {
+        "transfers": 3529,
+        "addresses": 2936192
+      },
+      "21-20": {
+        "transfers": 1562,
+        "addresses": 4637440
+      },
+      "19-17": {
+        "transfers": 1021,
+        "addresses": 14194944
+      },
+      "16up": {
+        "transfers": 502,
+        "addresses": 75404288
+      }
+    },
+    "types": {
+      "RESOURCE_TRANSFER": {
+        "transfers": 6040,
+        "addresses": 45558400
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2947,
+        "addresses": 44865920
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 849,
+        "addresses": 7573248
+      }
+    }
+  },
+  "yearlyTypes": [
+    {
+      "year": 2009,
+      "RESOURCE_TRANSFER": {
+        "transfers": 20,
+        "addresses": 17408
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "year": 2010,
+      "RESOURCE_TRANSFER": {
+        "transfers": 2,
+        "addresses": 8192
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 3,
+        "addresses": 35072
+      }
+    },
+    {
+      "year": 2011,
+      "RESOURCE_TRANSFER": {
+        "transfers": 53,
+        "addresses": 1931776
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 41,
+        "addresses": 1806848
+      }
+    },
+    {
+      "year": 2012,
+      "RESOURCE_TRANSFER": {
+        "transfers": 36,
+        "addresses": 4927744
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 86,
+        "addresses": 1756160
+      }
+    },
+    {
+      "year": 2013,
+      "RESOURCE_TRANSFER": {
+        "transfers": 184,
+        "addresses": 7105792
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 102,
+        "addresses": 2362624
+      }
+    },
+    {
+      "year": 2014,
+      "RESOURCE_TRANSFER": {
+        "transfers": 977,
+        "addresses": 14389504
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 180,
+        "addresses": 4359168
+      }
+    },
+    {
+      "year": 2015,
+      "RESOURCE_TRANSFER": {
+        "transfers": 2998,
+        "addresses": 49452800
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 322,
+        "addresses": 5909248
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 208,
+        "addresses": 6579456
+      }
+    },
+    {
+      "year": 2016,
+      "RESOURCE_TRANSFER": {
+        "transfers": 3150,
+        "addresses": 26671616
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 1031,
+        "addresses": 99750400
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 541,
+        "addresses": 8356864
+      }
+    },
+    {
+      "year": 2017,
+      "RESOURCE_TRANSFER": {
+        "transfers": 3536,
+        "addresses": 60896768
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2056,
+        "addresses": 59994496
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 703,
+        "addresses": 5220096
+      }
+    },
+    {
+      "year": 2018,
+      "RESOURCE_TRANSFER": {
+        "transfers": 4211,
+        "addresses": 51658880
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 4244,
+        "addresses": 228492928
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 348,
+        "addresses": 10255616
+      }
+    },
+    {
+      "year": 2019,
+      "RESOURCE_TRANSFER": {
+        "transfers": 4390,
+        "addresses": 38342272
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2739,
+        "addresses": 40527552
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 430,
+        "addresses": 4655872
+      }
+    },
+    {
+      "year": 2020,
+      "RESOURCE_TRANSFER": {
+        "transfers": 5267,
+        "addresses": 28336256
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2374,
+        "addresses": 44154880
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 518,
+        "addresses": 16974592
+      }
+    },
+    {
+      "year": 2021,
+      "RESOURCE_TRANSFER": {
+        "transfers": 6793,
+        "addresses": 31768256
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3548,
+        "addresses": 60282720
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 654,
+        "addresses": 7514880
+      }
+    },
+    {
+      "year": 2022,
+      "RESOURCE_TRANSFER": {
+        "transfers": 4764,
+        "addresses": 47712308
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3561,
+        "addresses": 64713152
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 631,
+        "addresses": 3948032
+      }
+    },
+    {
+      "year": 2023,
+      "RESOURCE_TRANSFER": {
+        "transfers": 6138,
+        "addresses": 41612800
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3249,
+        "addresses": 23787168
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 717,
+        "addresses": 3331072
+      }
+    },
+    {
+      "year": 2024,
+      "RESOURCE_TRANSFER": {
+        "transfers": 7078,
+        "addresses": 43636684
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 3220,
+        "addresses": 119536768
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 745,
+        "addresses": 3672320
+      }
+    },
+    {
+      "year": 2025,
+      "RESOURCE_TRANSFER": {
+        "transfers": 6741,
+        "addresses": 55374880
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2296,
+        "addresses": 93649920
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 823,
+        "addresses": 3385600
+      }
+    },
+    {
+      "year": 2026,
+      "RESOURCE_TRANSFER": {
+        "transfers": 5146,
+        "addresses": 40974464
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 2640,
+        "addresses": 31519104
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 765,
+        "addresses": 7109376
+      }
+    }
+  ],
+  "registryTypes": [
+    {
+      "registry": "AFRINIC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 27,
+        "addresses": 214528
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 97,
+        "addresses": 6287872
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "registry": "APNIC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 6097,
+        "addresses": 88973824
+      }
+    },
+    {
+      "registry": "ARIN",
+      "RESOURCE_TRANSFER": {
+        "transfers": 15164,
+        "addresses": 351573504
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 20833,
+        "addresses": 770343424
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    },
+    {
+      "registry": "LACNIC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 0,
+        "addresses": 0
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 1398,
+        "addresses": 2349824
+      }
+    },
+    {
+      "registry": "RIPE NCC",
+      "RESOURCE_TRANSFER": {
+        "transfers": 46293,
+        "addresses": 193030368
+      },
+      "MERGER_ACQUISITION": {
+        "transfers": 10350,
+        "addresses": 95687040
+      },
+      "NOT_DISTINGUISHED": {
+        "transfers": 0,
+        "addresses": 0
+      }
+    }
+  ],
+  "registryTypeCoverage": [
+    {
+      "registry": "ARIN",
+      "types": [
+        "MERGER_ACQUISITION",
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": "2015-05-11T15:43:42Z"
+    },
+    {
+      "registry": "RIPE NCC",
+      "types": [
+        "MERGER_ACQUISITION",
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": "2017-06-21T19:00:00Z"
+    },
+    {
+      "registry": "APNIC",
+      "types": [
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": null
+    },
+    {
+      "registry": "LACNIC",
+      "types": [
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": null
+    },
+    {
+      "registry": "AFRINIC",
+      "types": [
+        "MERGER_ACQUISITION",
+        "RESOURCE_TRANSFER"
+      ],
+      "firstMergerDate": "2018-02-12T00:00:00Z"
+    }
+  ]
+}
